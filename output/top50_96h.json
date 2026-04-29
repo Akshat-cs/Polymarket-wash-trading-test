@@ -1,0 +1,4817 @@
+{
+  "generated_at": "2026-04-29T13:45:54Z",
+  "since": "2026-04-25T13:44:56Z",
+  "thresholds": {
+    "trades_per_wallet": 50.0,
+    "avg_trade_usd": 5.0,
+    "both_sides_pct": 70.0,
+    "round_trip_ratio": 0.9,
+    "flag_signal_count": 2
+  },
+  "markets": [
+    {
+      "question_id": "0xad1b680de83be5ffcf38a1de87ae4ee2ce7a7482341594b6123c0570b4a3d100",
+      "market_id": "1976957",
+      "title": "Will Manchester United FC win on 2026-04-27?",
+      "volume_usd": 3011259.7628441136,
+      "trades": 18814,
+      "unique_wallets": 3453,
+      "distinct_buyers": 3194,
+      "distinct_sellers": 3452,
+      "trades_per_wallet": 5.448595424268752,
+      "avg_trade_usd": 160.05420234102868,
+      "both_sides_pct": 92.47031566753547,
+      "round_trip_wallets": 2279,
+      "round_trip_share_pct": 66.0005792064871,
+      "avg_round_trip_ratio": 0.8624388660371713,
+      "median_round_trip_ratio": 0.9646540955934674,
+      "wash_volume_usd": 806758.5801562641,
+      "wash_volume_share_pct": 53.582795487180846,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xdb859a551fcf56e49416160911476bea7307152f",
+          "buy_usd": 133217.73419022857,
+          "sell_usd": 133458.41951652613,
+          "trade_count": 82,
+          "round_trip_ratio": 0.998196551951016
+        },
+        {
+          "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+          "buy_usd": 86643.59237757897,
+          "sell_usd": 87834.0167917613,
+          "trade_count": 2398,
+          "round_trip_ratio": 0.9864468863241833
+        },
+        {
+          "address": "0x333da5f43ea268ec10fe32a4867c28d56535134e",
+          "buy_usd": 45743.57837326564,
+          "sell_usd": 45130.22628857833,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9865915149951238
+        },
+        {
+          "address": "0x38c2734df152fcd3a27469770b5b08a0e62fd3a7",
+          "buy_usd": 37392.152878423054,
+          "sell_usd": 36892.45802928983,
+          "trade_count": 11,
+          "round_trip_ratio": 0.9866363712526013
+        },
+        {
+          "address": "0x1d9c17ab5d8e0c6d0d827432ddcec975f21b4695",
+          "buy_usd": 35028.13731547836,
+          "sell_usd": 38472.693823871734,
+          "trade_count": 71,
+          "round_trip_ratio": 0.9104674987365694
+        },
+        {
+          "address": "0xef27152015c5313daf457804e7319e869ed3381b",
+          "buy_usd": 29677.885856997967,
+          "sell_usd": 29677.885856997967,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x2a2c53bd278c04da9962fcf96490e17f3dfb9bc1",
+          "buy_usd": 19583.368079327698,
+          "sell_usd": 20588.38672096197,
+          "trade_count": 19,
+          "round_trip_ratio": 0.9511851678688832
+        },
+        {
+          "address": "0xa5606e860a3ce42003cb74cfa14322c179d8f42e",
+          "buy_usd": 16841.793736499,
+          "sell_usd": 16803.863433018574,
+          "trade_count": 35,
+          "round_trip_ratio": 0.9977478465730034
+        },
+        {
+          "address": "0x203d36c5c586aadddfe9ca8f471540bbf4792b2c",
+          "buy_usd": 14205.915726494874,
+          "sell_usd": 14205.915726494872,
+          "trade_count": 8,
+          "round_trip_ratio": 0.9999999999999999
+        },
+        {
+          "address": "0xbe87c7186b2d00e6ff0fe5ab46934546072c6fc0",
+          "buy_usd": 13844.900883688926,
+          "sell_usd": 13844.900883688926,
+          "trade_count": 29,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%",
+        "median_roundtrip>=0.9"
+      ],
+      "flagged": true
+    },
+    {
+      "question_id": "0xf9aeaeb0fe5c44719770cfeb3b59eb847362fa2ef8e09c457a9319a2ba229a02",
+      "market_id": "2082881",
+      "title": "Spread: Nuggets (-11.5)",
+      "volume_usd": 2983442.6842856696,
+      "trades": 10045,
+      "unique_wallets": 1693,
+      "distinct_buyers": 1528,
+      "distinct_sellers": 1692,
+      "trades_per_wallet": 5.93325457767277,
+      "avg_trade_usd": 297.00773362724436,
+      "both_sides_pct": 90.19492025989368,
+      "round_trip_wallets": 1165,
+      "round_trip_share_pct": 68.81275841701122,
+      "avg_round_trip_ratio": 0.8682139298389018,
+      "median_round_trip_ratio": 0.9607843137254902,
+      "wash_volume_usd": 1024495.769457033,
+      "wash_volume_share_pct": 68.6787632860009,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x492442eab586f242b53bda933fd5de859c8a3782",
+          "buy_usd": 274506.394216809,
+          "sell_usd": 272314.2155308738,
+          "trade_count": 34,
+          "round_trip_ratio": 0.9920141070222073
+        },
+        {
+          "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+          "buy_usd": 231526.76635166962,
+          "sell_usd": 230929.2329972023,
+          "trade_count": 105,
+          "round_trip_ratio": 0.9974191607999237
+        },
+        {
+          "address": "0xa5ea13a81d2b7e8e424b182bdc1db08e756bd96a",
+          "buy_usd": 155591.22110009193,
+          "sell_usd": 155899.83467379288,
+          "trade_count": 177,
+          "round_trip_ratio": 0.9980204368122219
+        },
+        {
+          "address": "0x7436432fb1b261a72861f2051d94cf6ab121b38a",
+          "buy_usd": 32337.895045280457,
+          "sell_usd": 33657.80912876129,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9607843137254902
+        },
+        {
+          "address": "0x5d1d9cfd66ee3068c2a8a57dedf1e1b006dcafd2",
+          "buy_usd": 24566.6071945333,
+          "sell_usd": 24958.94193549247,
+          "trade_count": 16,
+          "round_trip_ratio": 0.9842807943552585
+        },
+        {
+          "address": "0x230287e270f04ba48df3162c5f7de6bdb8a0d6d2",
+          "buy_usd": 24494.03486820071,
+          "sell_usd": 24960.503219973332,
+          "trade_count": 17,
+          "round_trip_ratio": 0.981311740886724
+        },
+        {
+          "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+          "buy_usd": 23031.842549657653,
+          "sell_usd": 22695.831714494623,
+          "trade_count": 325,
+          "round_trip_ratio": 0.9854110310784482
+        },
+        {
+          "address": "0xdb859a551fcf56e49416160911476bea7307152f",
+          "buy_usd": 19258.712564674475,
+          "sell_usd": 20016.579626989893,
+          "trade_count": 7,
+          "round_trip_ratio": 0.9621380337481071
+        },
+        {
+          "address": "0xd106952ebf30a3125affd8a23b6c1f30c35fc79c",
+          "buy_usd": 17343.711215239993,
+          "sell_usd": 16976.702601500903,
+          "trade_count": 85,
+          "round_trip_ratio": 0.9788390956707929
+        },
+        {
+          "address": "0xd1001f4ef07ee37774934a8bc0083185ef6b853d",
+          "buy_usd": 14651.229949386521,
+          "sell_usd": 14981.298796046769,
+          "trade_count": 12,
+          "round_trip_ratio": 0.9779679418217501
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%",
+        "median_roundtrip>=0.9"
+      ],
+      "flagged": true
+    },
+    {
+      "question_id": "0x0f8cc583ba9da79ccea259218f306d7416f9c58e2d0c9b044c96bf8ae1e8d67a",
+      "market_id": "1733817",
+      "title": "Trump out as President by April 30?",
+      "volume_usd": 2635428.6514418474,
+      "trades": 3682,
+      "unique_wallets": 957,
+      "distinct_buyers": 838,
+      "distinct_sellers": 955,
+      "trades_per_wallet": 3.847439916405434,
+      "avg_trade_usd": 715.7600900167972,
+      "both_sides_pct": 87.35632183908046,
+      "round_trip_wallets": 320,
+      "round_trip_share_pct": 33.437826541274816,
+      "avg_round_trip_ratio": 0.6016842939035777,
+      "median_round_trip_ratio": 1.0,
+      "wash_volume_usd": 234367.86741693347,
+      "wash_volume_share_pct": 17.785939094857333,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x7131cb618fb195c70e8e629c45199096833c29cc",
+          "buy_usd": 49917.90661343672,
+          "sell_usd": 49917.90661343672,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xe71d94b0c62faafdc88e744c96ad82c1646b7359",
+          "buy_usd": 18987.40556898534,
+          "sell_usd": 18987.40556898534,
+          "trade_count": 24,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xb1ca909e848cc24ec4e220ce1c453bc290c51705",
+          "buy_usd": 18966.165442169648,
+          "sell_usd": 18966.165442169648,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xa8af4c7923857533b687df9bf02115156e3a325e",
+          "buy_usd": 12979.961520333216,
+          "sell_usd": 12979.961520333216,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x011f2d377e56119fb09196dffb0948ae55711122",
+          "buy_usd": 11128.131606651026,
+          "sell_usd": 11128.131606651026,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xcaab19659b995951a44cc992447cb2ad5be324dd",
+          "buy_usd": 9985.930697917938,
+          "sell_usd": 9985.930697917938,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xf0d5eb1cbe7350f1f896ade6c172e6700414c665",
+          "buy_usd": 7742.449835177813,
+          "sell_usd": 7742.449835177813,
+          "trade_count": 6,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xe5d7f91f7886fc307f3b17b9af56686b7857d8a3",
+          "buy_usd": 4991.52279740572,
+          "sell_usd": 4991.52279740572,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x1d620ed68c4fd00b189207ed1f8c13222766d76b",
+          "buy_usd": 4989.315620064735,
+          "sell_usd": 4989.315620064735,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x8f7a4b414417911e7e9bd738399874792cdbdb40",
+          "buy_usd": 4987.2914686162985,
+          "sell_usd": 4987.2914686162985,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%",
+        "median_roundtrip>=0.9"
+      ],
+      "flagged": true
+    },
+    {
+      "question_id": "0x4a988370f74fae221e5dfd27ed58707c531647fde9e2292363e1de1628a23f00",
+      "market_id": "1954638",
+      "title": "Will Club Atl\u00e9tico de Madrid win on 2026-04-25?",
+      "volume_usd": 2380151.5201411108,
+      "trades": 8013,
+      "unique_wallets": 1483,
+      "distinct_buyers": 1301,
+      "distinct_sellers": 1482,
+      "trades_per_wallet": 5.403236682400539,
+      "avg_trade_usd": 297.03625610147395,
+      "both_sides_pct": 87.66014834794336,
+      "round_trip_wallets": 706,
+      "round_trip_share_pct": 47.606203641267705,
+      "avg_round_trip_ratio": 0.8006545121161459,
+      "median_round_trip_ratio": 0.9275863086090805,
+      "wash_volume_usd": 983245.6774891572,
+      "wash_volume_share_pct": 82.62042724329281,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x2eb10cb8596bf8c8ef409f72cfb5eb6438054ea4",
+          "buy_usd": 750899.867358652,
+          "sell_usd": 772413.8441411466,
+          "trade_count": 404,
+          "round_trip_ratio": 0.9721470854702038
+        },
+        {
+          "address": "0xb90494d9a5d8f71f1930b2aa4b599f95c344c255",
+          "buy_usd": 54657.34351398898,
+          "sell_usd": 52599.285592272616,
+          "trade_count": 48,
+          "round_trip_ratio": 0.9623461773038856
+        },
+        {
+          "address": "0x4956f69ada024c5cb23ed4f38f0dc4c04d2ee2c7",
+          "buy_usd": 30570.10291952014,
+          "sell_usd": 31165.588460339306,
+          "trade_count": 24,
+          "round_trip_ratio": 0.9808928510502226
+        },
+        {
+          "address": "0xe5f0ae9cc9aef77ae3c2a64c9e69caa3f335dc1d",
+          "buy_usd": 22821.065522918183,
+          "sell_usd": 20830.57733623658,
+          "trade_count": 20,
+          "round_trip_ratio": 0.9127784728244769
+        },
+        {
+          "address": "0xbe87c7186b2d00e6ff0fe5ab46934546072c6fc0",
+          "buy_usd": 14379.287122713318,
+          "sell_usd": 15335.183219716555,
+          "trade_count": 31,
+          "round_trip_ratio": 0.9376664704094155
+        },
+        {
+          "address": "0x1d9c17ab5d8e0c6d0d827432ddcec975f21b4695",
+          "buy_usd": 10333.918375003024,
+          "sell_usd": 9656.402612185164,
+          "trade_count": 8,
+          "round_trip_ratio": 0.934437670375187
+        },
+        {
+          "address": "0x2a91d128f5dc0b0f3e095e2c63c7ccd4ef91c6b1",
+          "buy_usd": 10239.110366154433,
+          "sell_usd": 9599.687576293945,
+          "trade_count": 16,
+          "round_trip_ratio": 0.9375509427094261
+        },
+        {
+          "address": "0x8f8a3aeb8b35c76629175ac40c285b512b3df0b8",
+          "buy_usd": 6825.3138139970215,
+          "sell_usd": 6735.875353739495,
+          "trade_count": 6,
+          "round_trip_ratio": 0.9868960662183605
+        },
+        {
+          "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+          "buy_usd": 6920.238826154393,
+          "sell_usd": 6702.092600600546,
+          "trade_count": 271,
+          "round_trip_ratio": 0.9684770668998613
+        },
+        {
+          "address": "0x44c4c88662edc9e0978ee40e96ee8457531609cb",
+          "buy_usd": 5610.611822706449,
+          "sell_usd": 5443.954254348957,
+          "trade_count": 10,
+          "round_trip_ratio": 0.9702960080604721
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%",
+        "median_roundtrip>=0.9"
+      ],
+      "flagged": true
+    },
+    {
+      "question_id": "0xec7bbee74fbfb5eea9f853295f793575a4e5e7bad06501ba880c423d6497b100",
+      "market_id": "669660",
+      "title": "Will the Fed decrease interest rates by 50+ bps after the April 2026 meeting?",
+      "volume_usd": 2064683.082219072,
+      "trades": 1010,
+      "unique_wallets": 388,
+      "distinct_buyers": 380,
+      "distinct_sellers": 386,
+      "trades_per_wallet": 2.6030927835051547,
+      "avg_trade_usd": 2044.2406754644276,
+      "both_sides_pct": 97.42268041237114,
+      "round_trip_wallets": 200,
+      "round_trip_share_pct": 51.546391752577314,
+      "avg_round_trip_ratio": 0.766515576331684,
+      "median_round_trip_ratio": 1.0,
+      "wash_volume_usd": 2278.4341146137476,
+      "wash_volume_share_pct": 0.2207054568553873,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x101facdf34f80c5abe1f5213309df697d8d5f79a",
+          "buy_usd": 300.1327633857727,
+          "sell_usd": 300.1327633857727,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x66a2fce1c0a1c28050900be7f23a1878dd205577",
+          "buy_usd": 200.0595211982727,
+          "sell_usd": 200.0595211982727,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xdba87adf84a5de3c65c768c34ac0f9a8e24ab0cb",
+          "buy_usd": 150.0649631023407,
+          "sell_usd": 150.0649631023407,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xe9076a87c5ed90ef16e6fe6529c943baeca0cff6",
+          "buy_usd": 121.39551007568835,
+          "sell_usd": 121.39551007568836,
+          "trade_count": 84,
+          "round_trip_ratio": 0.9999999999999999
+        },
+        {
+          "address": "0x5b46a4f17b4e3312b1a4d631ffcd5e886ab21263",
+          "buy_usd": 100.0554084777832,
+          "sell_usd": 100.0554084777832,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xb41438605f81a83992de4aeefa29475843c9cf4d",
+          "buy_usd": 100.00211000442505,
+          "sell_usd": 100.00211000442505,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x9793031523f4b7a0fa7ec00089b29fac94b1789c",
+          "buy_usd": 99.99917149543762,
+          "sell_usd": 99.99917149543762,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x433e8ad93164b547a13969db912b79f445b086fc",
+          "buy_usd": 99.98571872711182,
+          "sell_usd": 99.98571872711182,
+          "trade_count": 10,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x32d1b0f5fb16cffd605508514213886a9d5ecef4",
+          "buy_usd": 99.1988353729248,
+          "sell_usd": 99.1988353729248,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x49490ec859df97de50edeb0dccda0b6fda318f6b",
+          "buy_usd": 78.63373032331467,
+          "sell_usd": 78.63373032331467,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%",
+        "median_roundtrip>=0.9"
+      ],
+      "flagged": true
+    },
+    {
+      "question_id": "0xef392369cc9a7e048f59aa0696f42203e1d4dbc51c2073fbbcea4e1752c8e936",
+      "market_id": "2092054",
+      "title": "Spread: Pistons (-3.5)",
+      "volume_usd": 1924544.6222779907,
+      "trades": 5952,
+      "unique_wallets": 982,
+      "distinct_buyers": 872,
+      "distinct_sellers": 981,
+      "trades_per_wallet": 6.0610997963340125,
+      "avg_trade_usd": 323.34419057089895,
+      "both_sides_pct": 88.69653767820775,
+      "round_trip_wallets": 624,
+      "round_trip_share_pct": 63.543788187372705,
+      "avg_round_trip_ratio": 0.8541264616834878,
+      "median_round_trip_ratio": 0.9607843137254902,
+      "wash_volume_usd": 711929.5460087783,
+      "wash_volume_share_pct": 73.98420777234061,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x492442eab586f242b53bda933fd5de859c8a3782",
+          "buy_usd": 275674.77255977754,
+          "sell_usd": 270697.2079152363,
+          "trade_count": 21,
+          "round_trip_ratio": 0.9819440690988077
+        },
+        {
+          "address": "0xc8075693f48668a264b9fa313b47f52712fcc12b",
+          "buy_usd": 61311.03225708008,
+          "sell_usd": 63782.28306770325,
+          "trade_count": 38,
+          "round_trip_ratio": 0.9612549019607843
+        },
+        {
+          "address": "0x9714ab63b5086174f156930849bdde6d23af76ad",
+          "buy_usd": 58767.11686570678,
+          "sell_usd": 61165.77469696012,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9607843137254902
+        },
+        {
+          "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+          "buy_usd": 34419.7750210968,
+          "sell_usd": 35042.813875364554,
+          "trade_count": 565,
+          "round_trip_ratio": 0.9822206385456461
+        },
+        {
+          "address": "0x5d1d9cfd66ee3068c2a8a57dedf1e1b006dcafd2",
+          "buy_usd": 23779.925111456767,
+          "sell_usd": 24367.832018925677,
+          "trade_count": 8,
+          "round_trip_ratio": 0.9758736473966045
+        },
+        {
+          "address": "0x230287e270f04ba48df3162c5f7de6bdb8a0d6d2",
+          "buy_usd": 21978.720674191936,
+          "sell_usd": 22712.68923686342,
+          "trade_count": 11,
+          "round_trip_ratio": 0.9676846473344851
+        },
+        {
+          "address": "0x163eff4d251df4bfc95c49f4d90cd1bf224edc5b",
+          "buy_usd": 20003.912448883057,
+          "sell_usd": 20003.912448883057,
+          "trade_count": 20,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xd1001f4ef07ee37774934a8bc0083185ef6b853d",
+          "buy_usd": 14594.35484395561,
+          "sell_usd": 14997.02760354906,
+          "trade_count": 10,
+          "round_trip_ratio": 0.9731498287368521
+        },
+        {
+          "address": "0x1a35315b790fd88b15a15b26f818f64c7ab32fad",
+          "buy_usd": 13280.065061935187,
+          "sell_usd": 13822.108533850907,
+          "trade_count": 7,
+          "round_trip_ratio": 0.9607843137254903
+        },
+        {
+          "address": "0xf070207d315d47fd07870e464d3ded9151f5ac55",
+          "buy_usd": 10884.845629460813,
+          "sell_usd": 11329.12504290819,
+          "trade_count": 2,
+          "round_trip_ratio": 0.9607843137254904
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%",
+        "median_roundtrip>=0.9"
+      ],
+      "flagged": true
+    },
+    {
+      "question_id": "0x3636e6efadf924fbba2a6e28158b5d10728db69dd629b9e3f5be75c14bc56331",
+      "market_id": "2006862",
+      "title": "Sabres vs. Bruins",
+      "volume_usd": 1568578.0586698519,
+      "trades": 6241,
+      "unique_wallets": 1307,
+      "distinct_buyers": 1158,
+      "distinct_sellers": 1306,
+      "trades_per_wallet": 4.775057383320582,
+      "avg_trade_usd": 251.33441093892836,
+      "both_sides_pct": 88.52333588370314,
+      "round_trip_wallets": 720,
+      "round_trip_share_pct": 55.08798775822494,
+      "avg_round_trip_ratio": 0.7325413889718495,
+      "median_round_trip_ratio": 0.9230769230769231,
+      "wash_volume_usd": 586867.3171312922,
+      "wash_volume_share_pct": 74.82793908630259,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x492442eab586f242b53bda933fd5de859c8a3782",
+          "buy_usd": 398167.4151316137,
+          "sell_usd": 367501.9787404553,
+          "trade_count": 91,
+          "round_trip_ratio": 0.9229835611208366
+        },
+        {
+          "address": "0xc8075693f48668a264b9fa313b47f52712fcc12b",
+          "buy_usd": 33121.729316711426,
+          "sell_usd": 35881.87342643738,
+          "trade_count": 7,
+          "round_trip_ratio": 0.9230769230769231
+        },
+        {
+          "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+          "buy_usd": 31202.04216865342,
+          "sell_usd": 34590.13165510926,
+          "trade_count": 193,
+          "round_trip_ratio": 0.9020504021135928
+        },
+        {
+          "address": "0x41bb029a2a2aa76315ff7a9f426a77675f9626e8",
+          "buy_usd": 21921.96723136476,
+          "sell_usd": 21338.626456718266,
+          "trade_count": 8,
+          "round_trip_ratio": 0.9733901265114618
+        },
+        {
+          "address": "0x146703a8a73ae1dff0f84ba44c45d878858a4372",
+          "buy_usd": 21177.4293465633,
+          "sell_usd": 20978.751512039635,
+          "trade_count": 11,
+          "round_trip_ratio": 0.9906184158958883
+        },
+        {
+          "address": "0x5d1d9cfd66ee3068c2a8a57dedf1e1b006dcafd2",
+          "buy_usd": 15626.641690215622,
+          "sell_usd": 15003.935693694257,
+          "trade_count": 9,
+          "round_trip_ratio": 0.9601510030839664
+        },
+        {
+          "address": "0x230287e270f04ba48df3162c5f7de6bdb8a0d6d2",
+          "buy_usd": 15617.768340640006,
+          "sell_usd": 15003.925690070197,
+          "trade_count": 7,
+          "round_trip_ratio": 0.9606958793867821
+        },
+        {
+          "address": "0x32ccd9015a900fde62040162a04bedf093c668b3",
+          "buy_usd": 7565.50105164186,
+          "sell_usd": 7658.818325848136,
+          "trade_count": 14,
+          "round_trip_ratio": 0.9878157086072489
+        },
+        {
+          "address": "0xd1001f4ef07ee37774934a8bc0083185ef6b853d",
+          "buy_usd": 7808.170615646891,
+          "sell_usd": 7501.967846346997,
+          "trade_count": 2,
+          "round_trip_ratio": 0.9607843137179546
+        },
+        {
+          "address": "0xa1d73a7bb263ca09b268e218a9257d3425f5a70c",
+          "buy_usd": 7040.866380242672,
+          "sell_usd": 6900.269805578556,
+          "trade_count": 12,
+          "round_trip_ratio": 0.9800313530933291
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%",
+        "median_roundtrip>=0.9"
+      ],
+      "flagged": true
+    },
+    {
+      "question_id": "0x4086c7664fad1bea0519aea7696edff1cf67053e0e3812034a08e3e3ee323bdc",
+      "market_id": "2073290",
+      "title": "Spread: Celtics (-7.5)",
+      "volume_usd": 1500793.78127653,
+      "trades": 4481,
+      "unique_wallets": 820,
+      "distinct_buyers": 709,
+      "distinct_sellers": 819,
+      "trades_per_wallet": 5.464634146341464,
+      "avg_trade_usd": 334.92385210366655,
+      "both_sides_pct": 86.34146341463415,
+      "round_trip_wallets": 391,
+      "round_trip_share_pct": 47.68292682926829,
+      "avg_round_trip_ratio": 0.8000742524651634,
+      "median_round_trip_ratio": 0.923076923076923,
+      "wash_volume_usd": 430046.6019113289,
+      "wash_volume_share_pct": 57.30921959785098,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xacdfb794e0a4968d572283d16818eddbc534f80a",
+          "buy_usd": 138573.9735915365,
+          "sell_usd": 142820.79200369812,
+          "trade_count": 93,
+          "round_trip_ratio": 0.9702647047913607
+        },
+        {
+          "address": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
+          "buy_usd": 122104.59395781734,
+          "sell_usd": 127362.84811328613,
+          "trade_count": 64,
+          "round_trip_ratio": 0.9587143799517446
+        },
+        {
+          "address": "0x3dfb153c197d4c19d3b31c1ecd2c7b6860eeabaf",
+          "buy_usd": 49004.69377091225,
+          "sell_usd": 50104.358904494584,
+          "trade_count": 28,
+          "round_trip_ratio": 0.9780525056576727
+        },
+        {
+          "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+          "buy_usd": 30571.04656502859,
+          "sell_usd": 31219.565591542116,
+          "trade_count": 363,
+          "round_trip_ratio": 0.9792271604608996
+        },
+        {
+          "address": "0xef27152015c5313daf457804e7319e869ed3381b",
+          "buy_usd": 29694.55560336113,
+          "sell_usd": 29694.55560336113,
+          "trade_count": 11,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x4df332e27f9ee3224f52ce30e3ce15c1075e788f",
+          "buy_usd": 11276.49545174788,
+          "sell_usd": 12001.31720993911,
+          "trade_count": 68,
+          "round_trip_ratio": 0.9396048162454238
+        },
+        {
+          "address": "0xdd34da6fc773a2cfd49564e8e2501f7985e4ebe6",
+          "buy_usd": 5374.143087744713,
+          "sell_usd": 4960.747465610504,
+          "trade_count": 5,
+          "round_trip_ratio": 0.9230769230769231
+        },
+        {
+          "address": "0x28ce6a72080508efa19d6dc13c1df40b2908979f",
+          "buy_usd": 3542.767214197591,
+          "sell_usd": 3270.2466588745638,
+          "trade_count": 6,
+          "round_trip_ratio": 0.9230769229683213
+        },
+        {
+          "address": "0x02c16393d07dafd7286175dbe2125888eee62e70",
+          "buy_usd": 3296.635700711212,
+          "sell_usd": 3131.1198969926454,
+          "trade_count": 11,
+          "round_trip_ratio": 0.9497925100784238
+        },
+        {
+          "address": "0x3a6cca73d4dab35679b3e3fcbee48ac1d6fd236d",
+          "buy_usd": 2644.793726503849,
+          "sell_usd": 2854.777567088604,
+          "trade_count": 5,
+          "round_trip_ratio": 0.9264447629806397
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%",
+        "median_roundtrip>=0.9"
+      ],
+      "flagged": true
+    },
+    {
+      "question_id": "0xae907dab471c0dd134ed0c3c569f262af38d5e3b0d199e73149ccce07da0a325",
+      "market_id": "2036399",
+      "title": "US x Iran ceasefire extended by April 22, 2026?",
+      "volume_usd": 43701572.30383492,
+      "trades": 7717,
+      "unique_wallets": 1633,
+      "distinct_buyers": 1546,
+      "distinct_sellers": 1631,
+      "trades_per_wallet": 4.725658297611758,
+      "avg_trade_usd": 5663.02608576324,
+      "both_sides_pct": 94.54990814451929,
+      "round_trip_wallets": 367,
+      "round_trip_share_pct": 22.4739742804654,
+      "avg_round_trip_ratio": 0.3452155746399795,
+      "median_round_trip_ratio": 0.003506638375729621,
+      "wash_volume_usd": 162429.07535093403,
+      "wash_volume_share_pct": 0.7433557503224225,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x80c617192887178f052428da220b3f1126963e50",
+          "buy_usd": 45301.405853440156,
+          "sell_usd": 45301.405853440156,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x28b340ecf1a193607e177312849bfc2f79a730c8",
+          "buy_usd": 29988.377981185913,
+          "sell_usd": 29988.377981185913,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x35bbbad2415fe5e39b12da9a316cdc80b022009b",
+          "buy_usd": 16022.968810712267,
+          "sell_usd": 16022.968810712267,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x018c63048e77a77dcaec44a2503d1468205a9794",
+          "buy_usd": 11978.83527881956,
+          "sell_usd": 11978.83527881956,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xbf4b67a4c363a5954c2e015dafca3dbb7ebe1b8b",
+          "buy_usd": 11477.807207986227,
+          "sell_usd": 11477.807207986227,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xa48e29c2bd8b5299dfe8e65330976594ec7db476",
+          "buy_usd": 10788.183650715973,
+          "sell_usd": 10788.183650715973,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x8e9e8bf3ed65d8f25a4222a86745f2f072a329b5",
+          "buy_usd": 7287.251972265976,
+          "sell_usd": 7287.251972265976,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x1ee9a5fc09665909c0cce297c581703bfbb9197f",
+          "buy_usd": 3992.9932704632956,
+          "sell_usd": 3992.9932704632956,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xdafd27c48807e5f5a576bd8a3854342c47a65ffb",
+          "buy_usd": 3006.0128349280353,
+          "sell_usd": 3006.0128349280353,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x340799a80e861ece53fdf2a7dbe59e9223c0c3eb",
+          "buy_usd": 2994.1879581212997,
+          "sell_usd": 2994.1879581212997,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x8ab792a118bfcc9e3529b26dae791ea7cf11a04e58beb9f9c69fc182ddad9fec",
+      "market_id": "2033536",
+      "title": "Lakers vs. Rockets",
+      "volume_usd": 11973832.11605331,
+      "trades": 51669,
+      "unique_wallets": 4775,
+      "distinct_buyers": 4423,
+      "distinct_sellers": 4774,
+      "trades_per_wallet": 10.820732984293194,
+      "avg_trade_usd": 231.74112361480402,
+      "both_sides_pct": 92.60732984293195,
+      "round_trip_wallets": 616,
+      "round_trip_share_pct": 12.900523560209423,
+      "avg_round_trip_ratio": 0.6467546235539222,
+      "median_round_trip_ratio": 0.6684053778429885,
+      "wash_volume_usd": 769553.6456717007,
+      "wash_volume_share_pct": 12.853924094024347,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+          "buy_usd": 412523.58771700657,
+          "sell_usd": 423154.11908879,
+          "trade_count": 8213,
+          "round_trip_ratio": 0.9748778733510265
+        },
+        {
+          "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+          "buy_usd": 108857.4843635871,
+          "sell_usd": 113826.81924819946,
+          "trade_count": 10,
+          "round_trip_ratio": 0.9563430225193525
+        },
+        {
+          "address": "0x0eb75bf6f54794a83bd26095811f30b530161f17",
+          "buy_usd": 52762.820067188055,
+          "sell_usd": 56053.94381175636,
+          "trade_count": 127,
+          "round_trip_ratio": 0.9412864908199724
+        },
+        {
+          "address": "0x635cfc3676fcd4bc65d177214eb5f9fdf73645c6",
+          "buy_usd": 14360.164171780201,
+          "sell_usd": 14983.243345215411,
+          "trade_count": 50,
+          "round_trip_ratio": 0.958414933330561
+        },
+        {
+          "address": "0xe9076a87c5ed90ef16e6fe6529c943baeca0cff6",
+          "buy_usd": 13741.635452807188,
+          "sell_usd": 14434.866661625545,
+          "trade_count": 112,
+          "round_trip_ratio": 0.9519752260226081
+        },
+        {
+          "address": "0x6a32a31f2b28c31c016c6a222f2942240d8d0086",
+          "buy_usd": 10202.668404579163,
+          "sell_usd": 9803.678297996521,
+          "trade_count": 6,
+          "round_trip_ratio": 0.9608935534547446
+        },
+        {
+          "address": "0x5aab13ebcf884659b76f0c7c0ea9a79c138fc4dd",
+          "buy_usd": 7744.285431821979,
+          "sell_usd": 7782.4036094480525,
+          "trade_count": 64,
+          "round_trip_ratio": 0.9951020045298348
+        },
+        {
+          "address": "0x1df231bd33dae91463e1682927e8096b82c289a0",
+          "buy_usd": 8025.146910941842,
+          "sell_usd": 7281.296460657741,
+          "trade_count": 326,
+          "round_trip_ratio": 0.9073100519480954
+        },
+        {
+          "address": "0xcbf4dbe990e90605e13da72bd0eba7dae5dd77c8",
+          "buy_usd": 7238.988559574756,
+          "sell_usd": 7962.060193692594,
+          "trade_count": 12182,
+          "round_trip_ratio": 0.9091853595014714
+        },
+        {
+          "address": "0xebe75a7eced2871a864c63c44198e3e43a21ddf5",
+          "buy_usd": 5251.896539330237,
+          "sell_usd": 5503.829287607424,
+          "trade_count": 9,
+          "round_trip_ratio": 0.9542259152469634
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xec7bbee74fbfb5eea9f853295f793575a4e5e7bad06501ba880c423d6497b102",
+      "market_id": "669662",
+      "title": "Will there be no change in Fed interest rates after the April 2026 meeting?",
+      "volume_usd": 8788235.754253576,
+      "trades": 8874,
+      "unique_wallets": 2717,
+      "distinct_buyers": 2394,
+      "distinct_sellers": 2715,
+      "trades_per_wallet": 3.2661023187338976,
+      "avg_trade_usd": 990.335334038041,
+      "both_sides_pct": 88.03827751196172,
+      "round_trip_wallets": 468,
+      "round_trip_share_pct": 17.22488038277512,
+      "avg_round_trip_ratio": 0.3259239584166763,
+      "median_round_trip_ratio": 0.003009027081243732,
+      "wash_volume_usd": 106409.92973048768,
+      "wash_volume_share_pct": 2.4216448603801832,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x7b02b2bac2a30ed5e40b7094e734f4c3dc2a4991",
+          "buy_usd": 15194.78602066813,
+          "sell_usd": 15194.786020668133,
+          "trade_count": 18,
+          "round_trip_ratio": 0.9999999999999999
+        },
+        {
+          "address": "0xda2acc9e466aadeba3d3ead64c6393e75a9a7e17",
+          "buy_usd": 14980.578889846802,
+          "sell_usd": 14980.578889846802,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x517d156fc6dd09662cc267aac9279b45a07da577",
+          "buy_usd": 6018.544420845553,
+          "sell_usd": 6018.544420845553,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x33d28264066e0b27c044e4cac74e5a4b7e4f9229",
+          "buy_usd": 5648.2537197618085,
+          "sell_usd": 5648.2537197618085,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x32fecbc1077d1b5460f9651fd305dee26889c924",
+          "buy_usd": 5271.83948173189,
+          "sell_usd": 5271.83948173189,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xbb550f07b67a7b244cdec69796156f7bf8d9827a",
+          "buy_usd": 5019.0504273334245,
+          "sell_usd": 5019.0504273334245,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xac2b6a3ff55486e881f7e788b4ce4a872d76b6e6",
+          "buy_usd": 4040.624007124128,
+          "sell_usd": 4040.624007124128,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x3f2bc37262bb9d0e147810968281e00791bb0e18",
+          "buy_usd": 2990.5728471279144,
+          "sell_usd": 2990.5728471279144,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x78b5b90e1c451d23127ad300fb6285b7deeb687f",
+          "buy_usd": 2029.6773288528575,
+          "sell_usd": 2029.6773288528573,
+          "trade_count": 13,
+          "round_trip_ratio": 0.9999999999999999
+        },
+        {
+          "address": "0xc56bb8a556aa229598081f261032eb42a71d0e6d",
+          "buy_usd": 1994.399341583252,
+          "sell_usd": 1994.399341583252,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x455eb565f99d2d3a2194452b922e34e849068c1397a18f045d17d6b931e9de2d",
+      "market_id": "2033534",
+      "title": "Spurs vs. Trail Blazers",
+      "volume_usd": 8460724.98808483,
+      "trades": 26985,
+      "unique_wallets": 3703,
+      "distinct_buyers": 3372,
+      "distinct_sellers": 3702,
+      "trades_per_wallet": 7.287334593572779,
+      "avg_trade_usd": 313.5343705052744,
+      "both_sides_pct": 91.0342965163381,
+      "round_trip_wallets": 741,
+      "round_trip_share_pct": 20.010802052389952,
+      "avg_round_trip_ratio": 0.6489220345334195,
+      "median_round_trip_ratio": 0.6014078830441679,
+      "wash_volume_usd": 476399.3627064916,
+      "wash_volume_share_pct": 11.261431221967406,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x0c154c190e293b7e5f8d453b5f690c4dc9599a45",
+          "buy_usd": 69033.02767237328,
+          "sell_usd": 72369.12354125532,
+          "trade_count": 104,
+          "round_trip_ratio": 0.9539016682027351
+        },
+        {
+          "address": "0x84cb17a50bc2487e8d64029783c3d2abcba328ad",
+          "buy_usd": 48576.42948841657,
+          "sell_usd": 49712.08888210694,
+          "trade_count": 43,
+          "round_trip_ratio": 0.9771552670743006
+        },
+        {
+          "address": "0x5b6331e7ff0831a3fe2ed12004747db1a9c911a4",
+          "buy_usd": 34839.6542742009,
+          "sell_usd": 35232.199126913096,
+          "trade_count": 241,
+          "round_trip_ratio": 0.9888583493951605
+        },
+        {
+          "address": "0xa38a455bbdd4b68486548b7e19da99903f4f821d",
+          "buy_usd": 34603.89987532346,
+          "sell_usd": 35471.33287917181,
+          "trade_count": 162,
+          "round_trip_ratio": 0.9755455199046752
+        },
+        {
+          "address": "0x3b5a307f9b679922a105fe9f55013b0d05babb9b",
+          "buy_usd": 24448.811913549904,
+          "sell_usd": 24797.413876437065,
+          "trade_count": 28,
+          "round_trip_ratio": 0.985942003282108
+        },
+        {
+          "address": "0xba8179e81c9ced0c5cec89a6df6b63a907e7dc35",
+          "buy_usd": 15095.3402507329,
+          "sell_usd": 14207.449641437532,
+          "trade_count": 22,
+          "round_trip_ratio": 0.941181146330752
+        },
+        {
+          "address": "0xe4d38496a46e4bfd2036d4e9389a955595d6c2f0",
+          "buy_usd": 14483.078164715198,
+          "sell_usd": 13982.41093440988,
+          "trade_count": 23,
+          "round_trip_ratio": 0.9654308825367606
+        },
+        {
+          "address": "0x90eb32975366558a97fac070cfe58cd0fe95db79",
+          "buy_usd": 11936.701890678316,
+          "sell_usd": 12781.302994250287,
+          "trade_count": 14,
+          "round_trip_ratio": 0.9339190140510777
+        },
+        {
+          "address": "0x7d4346127a9f0acbdaeba55d0bbad55435abce68",
+          "buy_usd": 10351.22247885653,
+          "sell_usd": 11062.520999541017,
+          "trade_count": 19,
+          "round_trip_ratio": 0.9357019506933367
+        },
+        {
+          "address": "0x4bb5cc0952d686c7350bc0cb6961b26fc9791d5b",
+          "buy_usd": 10014.866356067881,
+          "sell_usd": 10651.617542648719,
+          "trade_count": 103,
+          "round_trip_ratio": 0.9402202356561051
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xb1f8084dffb2a5e52c040d036e6da3038e47ad126064f341f984eb43ceb71608",
+      "market_id": "2023036",
+      "title": "Nuggets vs. Timberwolves",
+      "volume_usd": 8112406.440026106,
+      "trades": 29998,
+      "unique_wallets": 3783,
+      "distinct_buyers": 3439,
+      "distinct_sellers": 3782,
+      "trades_per_wallet": 7.929685434840074,
+      "avg_trade_usd": 270.43157677265503,
+      "both_sides_pct": 90.88025376685171,
+      "round_trip_wallets": 1675,
+      "round_trip_share_pct": 44.277028813111286,
+      "avg_round_trip_ratio": 0.7663402226201206,
+      "median_round_trip_ratio": 0.8868728625268267,
+      "wash_volume_usd": 1353368.339840142,
+      "wash_volume_share_pct": 33.36539779769187,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x492442eab586f242b53bda933fd5de859c8a3782",
+          "buy_usd": 237935.58685705665,
+          "sell_usd": 257566.52051469416,
+          "trade_count": 66,
+          "round_trip_ratio": 0.9237830537198348
+        },
+        {
+          "address": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+          "buy_usd": 211657.08238117665,
+          "sell_usd": 224352.46635586096,
+          "trade_count": 91,
+          "round_trip_ratio": 0.9434132185801457
+        },
+        {
+          "address": "0xa2b5bafa01d0f81926a2a88e5628a95b59fc4582",
+          "buy_usd": 187390.3106540066,
+          "sell_usd": 170011.36812289024,
+          "trade_count": 177,
+          "round_trip_ratio": 0.907258051547796
+        },
+        {
+          "address": "0xc8075693f48668a264b9fa313b47f52712fcc12b",
+          "buy_usd": 48427.02639470339,
+          "sell_usd": 50484.67809635371,
+          "trade_count": 35,
+          "round_trip_ratio": 0.9592420556248147
+        },
+        {
+          "address": "0x6368762641f182e0332713d7992bb0948e696dc8",
+          "buy_usd": 44308.86710377315,
+          "sell_usd": 41537.04171658201,
+          "trade_count": 55,
+          "round_trip_ratio": 0.9374430995787049
+        },
+        {
+          "address": "0xdb859a551fcf56e49416160911476bea7307152f",
+          "buy_usd": 40442.98706350983,
+          "sell_usd": 38899.256905893984,
+          "trade_count": 51,
+          "round_trip_ratio": 0.9618294723089658
+        },
+        {
+          "address": "0x230287e270f04ba48df3162c5f7de6bdb8a0d6d2",
+          "buy_usd": 34053.865272070645,
+          "sell_usd": 32730.30301986984,
+          "trade_count": 103,
+          "round_trip_ratio": 0.9611332739579983
+        },
+        {
+          "address": "0x0979bad57d7a1403db89cbcd9c52bf43f2138d9b",
+          "buy_usd": 25815.362070598647,
+          "sell_usd": 25997.825382140134,
+          "trade_count": 33,
+          "round_trip_ratio": 0.9929815933117685
+        },
+        {
+          "address": "0x8516cc7ba51b0dc7a332d4462df1aff47ae393a0",
+          "buy_usd": 24767.03998524163,
+          "sell_usd": 26830.959983177592,
+          "trade_count": 7,
+          "round_trip_ratio": 0.9230769231056215
+        },
+        {
+          "address": "0xe1a24206ed13433b70c603424c8a616b691d14b8",
+          "buy_usd": 24193.369534726142,
+          "sell_usd": 26823.419716358185,
+          "trade_count": 13,
+          "round_trip_ratio": 0.9019494825997852
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x9f161120e6fa8a7c0a5bbe4b43f96d7c88ed6a6176c781d35562b326e88be05d",
+      "market_id": "2033537",
+      "title": "Celtics vs. 76ers",
+      "volume_usd": 6667469.296030968,
+      "trades": 18821,
+      "unique_wallets": 3194,
+      "distinct_buyers": 2865,
+      "distinct_sellers": 3193,
+      "trades_per_wallet": 5.8926111458985595,
+      "avg_trade_usd": 354.2569096238759,
+      "both_sides_pct": 89.66812773951159,
+      "round_trip_wallets": 382,
+      "round_trip_share_pct": 11.959924859110833,
+      "avg_round_trip_ratio": 0.48632539005956144,
+      "median_round_trip_ratio": 0.416164849736562,
+      "wash_volume_usd": 75985.29523123753,
+      "wash_volume_share_pct": 2.279284443843492,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+          "buy_usd": 40992.33237653096,
+          "sell_usd": 37172.63728085985,
+          "trade_count": 1207,
+          "round_trip_ratio": 0.9068192787718035
+        },
+        {
+          "address": "0x4924c71c054637d76d0a96d6d097a0d95f77f328",
+          "buy_usd": 4938.920917623117,
+          "sell_usd": 4938.920917623117,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x3a6cca73d4dab35679b3e3fcbee48ac1d6fd236d",
+          "buy_usd": 3544.955407660008,
+          "sell_usd": 3651.0407420396805,
+          "trade_count": 5,
+          "round_trip_ratio": 0.9709438097586369
+        },
+        {
+          "address": "0xa38a455bbdd4b68486548b7e19da99903f4f821d",
+          "buy_usd": 2029.8402941192387,
+          "sell_usd": 1967.3124930597542,
+          "trade_count": 26,
+          "round_trip_ratio": 0.969195704095225
+        },
+        {
+          "address": "0xe8c9288c49bff44a08a7a784622aefdc370fdfea",
+          "buy_usd": 1724.934954178742,
+          "sell_usd": 1724.934954178742,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xd0c7f0d430bf1ec764a8279a75235fb5e54e4459",
+          "buy_usd": 1609.1804006864218,
+          "sell_usd": 1615.0881909166958,
+          "trade_count": 5,
+          "round_trip_ratio": 0.996342125300959
+        },
+        {
+          "address": "0xbff9efe3a976c115e3e639b4c6b9c7168479009d",
+          "buy_usd": 1217.8167618910647,
+          "sell_usd": 1217.8167618910647,
+          "trade_count": 6,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x853212cd809da6acc458021c106af749b7aa738b",
+          "buy_usd": 1084.9309474201202,
+          "sell_usd": 1084.9309474201202,
+          "trade_count": 5,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x36ee2ec5f9775f9638fdc9bf79b3dca45b3cc7df",
+          "buy_usd": 939.5381811527669,
+          "sell_usd": 939.5381811527669,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xd5a216dfca827813aa2404f6cfb1af0d7fd8da60",
+          "buy_usd": 919.7485579805434,
+          "sell_usd": 919.7485579805434,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x724b04012e724d639c9d9757354dcc641aa7e859eab35cb1f9d9c47595cfe8ce",
+      "market_id": "2043790",
+      "title": "Pistons vs. Magic",
+      "volume_usd": 6282308.474731483,
+      "trades": 34339,
+      "unique_wallets": 4411,
+      "distinct_buyers": 4102,
+      "distinct_sellers": 4410,
+      "trades_per_wallet": 7.784856041713897,
+      "avg_trade_usd": 182.9496629118927,
+      "both_sides_pct": 92.97211516662888,
+      "round_trip_wallets": 917,
+      "round_trip_share_pct": 20.7889367490365,
+      "avg_round_trip_ratio": 0.7386110687141306,
+      "median_round_trip_ratio": 0.7543854355184632,
+      "wash_volume_usd": 766276.5764609487,
+      "wash_volume_share_pct": 24.394745324685786,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x6db568e61e5e3de7d87f831431b673f38ce2e279",
+          "buy_usd": 181494.69301984133,
+          "sell_usd": 199694.75283347542,
+          "trade_count": 495,
+          "round_trip_ratio": 0.9088606007148768
+        },
+        {
+          "address": "0xc8ec6d4cef5c5fe8409ef69303c37f05b678e8f1",
+          "buy_usd": 122579.76572279778,
+          "sell_usd": 113181.78735222193,
+          "trade_count": 109,
+          "round_trip_ratio": 0.923331731667456
+        },
+        {
+          "address": "0xfbf3d501e88815464642d0e913f15379c3eeb218",
+          "buy_usd": 73828.45712040331,
+          "sell_usd": 73315.35296593032,
+          "trade_count": 235,
+          "round_trip_ratio": 0.993050049066633
+        },
+        {
+          "address": "0x0eb75bf6f54794a83bd26095811f30b530161f17",
+          "buy_usd": 66791.64996839508,
+          "sell_usd": 72036.47170273986,
+          "trade_count": 181,
+          "round_trip_ratio": 0.9271921346177578
+        },
+        {
+          "address": "0x53757615de1c42b83f893b79d4241a009dc2aeea",
+          "buy_usd": 49524.20141338516,
+          "sell_usd": 51258.208908250825,
+          "trade_count": 293,
+          "round_trip_ratio": 0.9661711259172275
+        },
+        {
+          "address": "0x69111616d71eda14e0cfb8ace1fe480f076d5318",
+          "buy_usd": 23709.596566640517,
+          "sell_usd": 21778.200129525823,
+          "trade_count": 7,
+          "round_trip_ratio": 0.9185394643183353
+        },
+        {
+          "address": "0x36d8cbf698826ca74d9e444df634e303de4cc7c7",
+          "buy_usd": 14363.164705380937,
+          "sell_usd": 14710.40578217987,
+          "trade_count": 169,
+          "round_trip_ratio": 0.9763948675556198
+        },
+        {
+          "address": "0x38c2734df152fcd3a27469770b5b08a0e62fd3a7",
+          "buy_usd": 13416.996986857206,
+          "sell_usd": 12991.749918079451,
+          "trade_count": 35,
+          "round_trip_ratio": 0.9683053466290324
+        },
+        {
+          "address": "0x6815040a7176c958e6ff8818bfe188e80dbd9edb",
+          "buy_usd": 10947.574690231919,
+          "sell_usd": 10135.90728593513,
+          "trade_count": 84,
+          "round_trip_ratio": 0.9258587013778489
+        },
+        {
+          "address": "0x5b6331e7ff0831a3fe2ed12004747db1a9c911a4",
+          "buy_usd": 10513.212957307653,
+          "sell_usd": 9855.102861916444,
+          "trade_count": 124,
+          "round_trip_ratio": 0.9374016204119825
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xd4284f528524727b757525c832ec490a64bfdadc1925ff6d3f769ab9d2d8b83d",
+      "market_id": "2002497",
+      "title": "Israel x Hezbollah Ceasefire extended by April 26, 2026?",
+      "volume_usd": 5610132.7482867455,
+      "trades": 28874,
+      "unique_wallets": 2161,
+      "distinct_buyers": 2001,
+      "distinct_sellers": 2159,
+      "trades_per_wallet": 13.361406756131421,
+      "avg_trade_usd": 194.29704053081477,
+      "both_sides_pct": 92.50347061545581,
+      "round_trip_wallets": 407,
+      "round_trip_share_pct": 18.83387320684868,
+      "avg_round_trip_ratio": 0.540590806912092,
+      "median_round_trip_ratio": 0.5665628438512923,
+      "wash_volume_usd": 171240.1692790215,
+      "wash_volume_share_pct": 6.104674415460696,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xc6dd722558dbfbd8fa780efcbe819ed8c6604b9f",
+          "buy_usd": 37783.043939199226,
+          "sell_usd": 37783.043939199226,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x5cd0d5c057eb456fdc2acb43c54369a84dadd6aa",
+          "buy_usd": 19278.968114989093,
+          "sell_usd": 20775.26006548178,
+          "trade_count": 123,
+          "round_trip_ratio": 0.9279772216676707
+        },
+        {
+          "address": "0x326fe03aba2bcbf071149c995df269d2a5110031",
+          "buy_usd": 12990.693562566757,
+          "sell_usd": 12990.693562566757,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x2de8ceaacf0bd664b5fdb65fb8d3ef0e3c3f3035",
+          "buy_usd": 11070.508816893578,
+          "sell_usd": 11169.92242000866,
+          "trade_count": 9,
+          "round_trip_ratio": 0.9910998841910484
+        },
+        {
+          "address": "0xeff9837de49ff99f1a2e5f7fa03e27a07b3c05fd",
+          "buy_usd": 7980.927459745868,
+          "sell_usd": 8775.898932039277,
+          "trade_count": 57,
+          "round_trip_ratio": 0.9094142402448246
+        },
+        {
+          "address": "0xc26629ee1555084e74c45847e9179880cb4d2f2f",
+          "buy_usd": 7446.572828938709,
+          "sell_usd": 7446.572828938709,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xcd0dcf03cd687a904a7dbcf01b42d37995bc7ec8",
+          "buy_usd": 6536.125260059232,
+          "sell_usd": 6218.224335716248,
+          "trade_count": 16,
+          "round_trip_ratio": 0.9513624798035002
+        },
+        {
+          "address": "0xd8c95ad7b7aa4a3ffbbd779b0bf80da5faaee4b3",
+          "buy_usd": 5246.2478245687425,
+          "sell_usd": 5032.361500960909,
+          "trade_count": 22,
+          "round_trip_ratio": 0.9592306099978387
+        },
+        {
+          "address": "0x2fadc932219a1244ecf34d7bfa15fe6dbb89f5c0",
+          "buy_usd": 4853.097553396422,
+          "sell_usd": 4818.034000290961,
+          "trade_count": 20,
+          "round_trip_ratio": 0.9927750158080128
+        },
+        {
+          "address": "0xa39e8a1fed07d38803b535893144a34e3d761d88",
+          "buy_usd": 4086.917749394988,
+          "sell_usd": 4086.917749394988,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x825ac25c4a868f3d61e38b6b7d6692eb03bb7f8ca786112f19d25fe42106f67f",
+      "market_id": "1507751",
+      "title": "Will the Iranian regime fall by April 30?",
+      "volume_usd": 5602429.953938846,
+      "trades": 3710,
+      "unique_wallets": 1124,
+      "distinct_buyers": 961,
+      "distinct_sellers": 1122,
+      "trades_per_wallet": 3.300711743772242,
+      "avg_trade_usd": 1510.0889363716565,
+      "both_sides_pct": 85.3202846975089,
+      "round_trip_wallets": 376,
+      "round_trip_share_pct": 33.45195729537366,
+      "avg_round_trip_ratio": 0.5803076837363437,
+      "median_round_trip_ratio": 0.7498864869912675,
+      "wash_volume_usd": 268696.991652123,
+      "wash_volume_share_pct": 9.592158897523131,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x17792fb9f1d740a48b30a15af76725c86dc94822",
+          "buy_usd": 29845.611375474928,
+          "sell_usd": 29945.228769779205,
+          "trade_count": 24,
+          "round_trip_ratio": 0.9966733466933867
+        },
+        {
+          "address": "0x3e354ff18bb29f74d734bc4b04c947f578e94956",
+          "buy_usd": 29181.93664887667,
+          "sell_usd": 31764.9318665576,
+          "trade_count": 18,
+          "round_trip_ratio": 0.9186840623952248
+        },
+        {
+          "address": "0xf92a950992181e21874dd1b36c7e5666c443a517",
+          "buy_usd": 23743.57964434844,
+          "sell_usd": 23743.57964434844,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xf1ef8705e9f63c790c6fffd6329aea7011718cd6",
+          "buy_usd": 17973.6652135849,
+          "sell_usd": 17973.6652135849,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x33dc4cd4a175180fda291f2ab1876e03e247bb81",
+          "buy_usd": 16744.931036403752,
+          "sell_usd": 16744.931036403752,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x70c14608f9c06ad9a5f48f1d6ddb6c0fc2d41be2",
+          "buy_usd": 14138.213437781096,
+          "sell_usd": 14138.213437781096,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x67ce19b76f08d420ddd99856e78e65dfab5f3881",
+          "buy_usd": 10819.24404693695,
+          "sell_usd": 10819.24404693695,
+          "trade_count": 6,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x9aeef65a2a8692e07a926bb10e2c9e6625d7ebad",
+          "buy_usd": 10539.274690904054,
+          "sell_usd": 10539.274690904054,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xf7ba9ecffae37008723cf45269fec9078a36627a",
+          "buy_usd": 10496.087563155006,
+          "sell_usd": 10496.087563155006,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x3dca854f147d9b9ecc56d37800f36b347ce23c13",
+          "buy_usd": 9960.777042195654,
+          "sell_usd": 9960.777042195654,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x31003157e51b5add902b5b23b823089f168e0dcddb61e4dc062e5a79c5449d4f",
+      "market_id": "2043788",
+      "title": "Timberwolves vs. Nuggets",
+      "volume_usd": 5414519.158832705,
+      "trades": 21793,
+      "unique_wallets": 3545,
+      "distinct_buyers": 3206,
+      "distinct_sellers": 3544,
+      "trades_per_wallet": 6.147531734837799,
+      "avg_trade_usd": 248.4522167132889,
+      "both_sides_pct": 90.40902679830748,
+      "round_trip_wallets": 614,
+      "round_trip_share_pct": 17.320169252468265,
+      "avg_round_trip_ratio": 0.4157929366902242,
+      "median_round_trip_ratio": 0.25,
+      "wash_volume_usd": 103647.56221289674,
+      "wash_volume_share_pct": 3.8285047729055117,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x635cfc3676fcd4bc65d177214eb5f9fdf73645c6",
+          "buy_usd": 17998.812703171698,
+          "sell_usd": 19983.375070480914,
+          "trade_count": 59,
+          "round_trip_ratio": 0.9006893299900688
+        },
+        {
+          "address": "0x63040aeb337861755eeed2c97dfe3e31a64bc7e5",
+          "buy_usd": 16754.264374050035,
+          "sell_usd": 18593.370332186572,
+          "trade_count": 54,
+          "round_trip_ratio": 0.9010880800371678
+        },
+        {
+          "address": "0x0e1d01759cfa75782134472a7af5963da9d50c53",
+          "buy_usd": 7995.707988739014,
+          "sell_usd": 7995.707988739014,
+          "trade_count": 22,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xde195f2a4b343ab4676bfb745fd388397c5d3c92",
+          "buy_usd": 4718.106681179062,
+          "sell_usd": 4309.231393091389,
+          "trade_count": 20,
+          "round_trip_ratio": 0.9133391176340474
+        },
+        {
+          "address": "0xb4e66873be048879f9b570fc4973deaaef424a4d",
+          "buy_usd": 3797.8283249401,
+          "sell_usd": 3797.8283249401,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xd13e1585ab393467fe2351e6a9b4801f5b19f2d6",
+          "buy_usd": 3271.070361373334,
+          "sell_usd": 3404.863745866619,
+          "trade_count": 8,
+          "round_trip_ratio": 0.9607052162790052
+        },
+        {
+          "address": "0x1fe4c069278b86cef3d8df07cb726439d019d0f1",
+          "buy_usd": 3238.8708329200745,
+          "sell_usd": 3238.8708329200745,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xa62373e4098417a42d666da61338dcc69e0fa4fe",
+          "buy_usd": 2626.25699935317,
+          "sell_usd": 2784.6259940981868,
+          "trade_count": 109,
+          "round_trip_ratio": 0.9431273732699945
+        },
+        {
+          "address": "0x8e8ccd010d924673af70bc0191c4f49329da65dd",
+          "buy_usd": 2057.364391323546,
+          "sell_usd": 2057.364391323546,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x75bd4409cfd0346a055138f69f959b770cdf0288",
+          "buy_usd": 1794.6364899477003,
+          "sell_usd": 1802.4888862905502,
+          "trade_count": 7,
+          "round_trip_ratio": 0.9956435812711113
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x790da3b1a9e37541ebaf1768beb89e4508ecadf6f1f1fd19eeef45fa790d414a",
+      "market_id": "2023037",
+      "title": "Pistons vs. Magic",
+      "volume_usd": 5351523.839926396,
+      "trades": 19857,
+      "unique_wallets": 2630,
+      "distinct_buyers": 2406,
+      "distinct_sellers": 2629,
+      "trades_per_wallet": 7.550190114068441,
+      "avg_trade_usd": 269.50313944333965,
+      "both_sides_pct": 91.4448669201521,
+      "round_trip_wallets": 641,
+      "round_trip_share_pct": 24.372623574144487,
+      "avg_round_trip_ratio": 0.7064213401741198,
+      "median_round_trip_ratio": 0.8181818181818182,
+      "wash_volume_usd": 602589.2510898793,
+      "wash_volume_share_pct": 22.52028652452634,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x53757615de1c42b83f893b79d4241a009dc2aeea",
+          "buy_usd": 197767.86750794065,
+          "sell_usd": 218944.31266277638,
+          "trade_count": 806,
+          "round_trip_ratio": 0.9032793092577278
+        },
+        {
+          "address": "0xabb89972b21b304c1bed2bf26f35c8741ac9bba3",
+          "buy_usd": 91344.78603415276,
+          "sell_usd": 86546.92207388664,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9474752290900079
+        },
+        {
+          "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+          "buy_usd": 47469.247971310695,
+          "sell_usd": 43549.593871309386,
+          "trade_count": 762,
+          "round_trip_ratio": 0.917427507965362
+        },
+        {
+          "address": "0x1b4d7cbd8dce8a56dd2c51e952cccbf55f78e246",
+          "buy_usd": 38914.72877066695,
+          "sell_usd": 36476.89722666716,
+          "trade_count": 7,
+          "round_trip_ratio": 0.9373545281950578
+        },
+        {
+          "address": "0xa38a455bbdd4b68486548b7e19da99903f4f821d",
+          "buy_usd": 21270.891136198992,
+          "sell_usd": 23029.59994397723,
+          "trade_count": 198,
+          "round_trip_ratio": 0.9236326808951719
+        },
+        {
+          "address": "0x5b6331e7ff0831a3fe2ed12004747db1a9c911a4",
+          "buy_usd": 16704.19358526857,
+          "sell_usd": 17077.599627908156,
+          "trade_count": 112,
+          "round_trip_ratio": 0.9781347466403085
+        },
+        {
+          "address": "0x3354c1ef2d89dd8ae5e5c61b829411e356ed5042",
+          "buy_usd": 16308.361036366336,
+          "sell_usd": 17340.701753699097,
+          "trade_count": 67,
+          "round_trip_ratio": 0.9404671891601767
+        },
+        {
+          "address": "0xbba9715c2d807f00071edefd8bc9627554eaf183",
+          "buy_usd": 13652.300058834362,
+          "sell_usd": 12495.609599203903,
+          "trade_count": 29,
+          "round_trip_ratio": 0.915275048552572
+        },
+        {
+          "address": "0x0d034432939d9ecaa901f5347a189adeb2009e27",
+          "buy_usd": 11473.092690178617,
+          "sell_usd": 10905.237027841644,
+          "trade_count": 20,
+          "round_trip_ratio": 0.9505054410635871
+        },
+        {
+          "address": "0xaa14ca692351a69eb171067ffc93e37aa826c21c",
+          "buy_usd": 10377.97520957574,
+          "sell_usd": 9961.568716850392,
+          "trade_count": 11,
+          "round_trip_ratio": 0.9598759406997687
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x740a07f51f4c86eea338f32ea4f07b46d87a8b1eeb01b278be27f0cc665da7d4",
+      "market_id": "2033533",
+      "title": "Cavaliers vs. Raptors",
+      "volume_usd": 4513803.857604344,
+      "trades": 24487,
+      "unique_wallets": 3034,
+      "distinct_buyers": 2804,
+      "distinct_sellers": 3033,
+      "trades_per_wallet": 8.070863546473303,
+      "avg_trade_usd": 184.33470239736775,
+      "both_sides_pct": 92.38628872775215,
+      "round_trip_wallets": 487,
+      "round_trip_share_pct": 16.051417270929466,
+      "avg_round_trip_ratio": 0.6716999112284935,
+      "median_round_trip_ratio": 0.6666666666666666,
+      "wash_volume_usd": 262655.6917322973,
+      "wash_volume_share_pct": 11.637886803158484,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x6db568e61e5e3de7d87f831431b673f38ce2e279",
+          "buy_usd": 152269.00433435393,
+          "sell_usd": 165263.38567518428,
+          "trade_count": 509,
+          "round_trip_ratio": 0.9213716862465224
+        },
+        {
+          "address": "0x90eb32975366558a97fac070cfe58cd0fe95db79",
+          "buy_usd": 22641.55997679031,
+          "sell_usd": 22488.100927508196,
+          "trade_count": 44,
+          "round_trip_ratio": 0.9932222404534217
+        },
+        {
+          "address": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+          "buy_usd": 13279.435880618696,
+          "sell_usd": 14029.546164299494,
+          "trade_count": 111,
+          "round_trip_ratio": 0.946533531812342
+        },
+        {
+          "address": "0x8873852c2fd3d4f207b9b5070f1ea9258e2809fc",
+          "buy_usd": 7013.266720634796,
+          "sell_usd": 6467.7879859862005,
+          "trade_count": 5,
+          "round_trip_ratio": 0.9222218751436246
+        },
+        {
+          "address": "0xec690ecdbe75275f390d9460b112dfc53ae36fba",
+          "buy_usd": 5082.568187707043,
+          "sell_usd": 4954.134916910934,
+          "trade_count": 240,
+          "round_trip_ratio": 0.9747306349756913
+        },
+        {
+          "address": "0xa07c39ac29cc1bfc632db9dd6017483e43b411a0",
+          "buy_usd": 5462.140316248182,
+          "sell_usd": 4921.779559187931,
+          "trade_count": 6,
+          "round_trip_ratio": 0.9010716082388356
+        },
+        {
+          "address": "0xd3b5609f6bcf833a4e38f923f86716854593a2a7",
+          "buy_usd": 4915.9053020419315,
+          "sell_usd": 4475.047604727315,
+          "trade_count": 32,
+          "round_trip_ratio": 0.9103201403958094
+        },
+        {
+          "address": "0x8e8ccd010d924673af70bc0191c4f49329da65dd",
+          "buy_usd": 3823.3137858160044,
+          "sell_usd": 3622.3629094846747,
+          "trade_count": 7,
+          "round_trip_ratio": 0.947440652902508
+        },
+        {
+          "address": "0xa08455c829a493054315e40e7817321e8c77bb99",
+          "buy_usd": 3538.071927151036,
+          "sell_usd": 3360.901158806491,
+          "trade_count": 9,
+          "round_trip_ratio": 0.9499244865586414
+        },
+        {
+          "address": "0xdaef2be2a19ad331737d06545f85615b094554e9",
+          "buy_usd": 2634.1347608566284,
+          "sell_usd": 2616.3560119352437,
+          "trade_count": 19,
+          "round_trip_ratio": 0.9932506304591634
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x4e0da3e7a9880d7fdc4bebdec58be1c6e10578d680f53d55c1b83f243cfec600",
+      "market_id": "1953339",
+      "title": "Will Arsenal FC win on 2026-04-25?",
+      "volume_usd": 4274782.545558331,
+      "trades": 7813,
+      "unique_wallets": 1572,
+      "distinct_buyers": 1360,
+      "distinct_sellers": 1571,
+      "trades_per_wallet": 4.9701017811704835,
+      "avg_trade_usd": 547.1371490539269,
+      "both_sides_pct": 86.45038167938931,
+      "round_trip_wallets": 244,
+      "round_trip_share_pct": 15.521628498727736,
+      "avg_round_trip_ratio": 0.5829971719988329,
+      "median_round_trip_ratio": 0.5862243063069787,
+      "wash_volume_usd": 30299.409496917626,
+      "wash_volume_share_pct": 1.4175883415824235,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xaca05b6bdb509612dfbf36d99f60dbf4021d9b86",
+          "buy_usd": 5283.758519789469,
+          "sell_usd": 5283.758519789469,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x86fbea68d619daf670185ecd38a69aa90f7703d4",
+          "buy_usd": 3089.686565720642,
+          "sell_usd": 2923.753994319046,
+          "trade_count": 10,
+          "round_trip_ratio": 0.946294691104729
+        },
+        {
+          "address": "0x0ebbb3e9fde570bb7f6c452e9f9eee4ec6eacb1a",
+          "buy_usd": 1433.1287365217936,
+          "sell_usd": 1433.1287365217936,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x054be6601ebd00ff07b1a472d121bd76fc78afd5",
+          "buy_usd": 1358.9853240637779,
+          "sell_usd": 1358.9853240637779,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xbe6fc888fa1cc0bfe07c847b85a00664cff0607f",
+          "buy_usd": 1338.7172790441014,
+          "sell_usd": 1338.7172790441014,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x8310308a509afb014a76922c21334b629ea3c875",
+          "buy_usd": 1307.683101469517,
+          "sell_usd": 1307.6831014695167,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9999999999999998
+        },
+        {
+          "address": "0x319fae12252753985892dd2b949ad124eb77500b",
+          "buy_usd": 1176.6998891994645,
+          "sell_usd": 1176.6998891994645,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x5b6331e7ff0831a3fe2ed12004747db1a9c911a4",
+          "buy_usd": 1020.5855275855243,
+          "sell_usd": 1057.411644505299,
+          "trade_count": 8,
+          "round_trip_ratio": 0.9651733389629888
+        },
+        {
+          "address": "0x3b5a522996a974b0224f86451b41053d94c487ef",
+          "buy_usd": 1020.3833518901674,
+          "sell_usd": 1020.3833518901674,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xc3675b07c9fad67ff4bdcf5c7f5bdcab2879a0b4",
+          "buy_usd": 993.7262394389211,
+          "sell_usd": 993.7262394389211,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x9065d8d7f22b4545e99f62e1c0509af1f858eac6b65843e4dc6fd499353052ae",
+      "market_id": "2023034",
+      "title": "Knicks vs. Hawks",
+      "volume_usd": 4270616.21855477,
+      "trades": 16171,
+      "unique_wallets": 2401,
+      "distinct_buyers": 2225,
+      "distinct_sellers": 2400,
+      "trades_per_wallet": 6.735110370678884,
+      "avg_trade_usd": 264.09104066259164,
+      "both_sides_pct": 92.62807163681799,
+      "round_trip_wallets": 427,
+      "round_trip_share_pct": 17.784256559766764,
+      "avg_round_trip_ratio": 0.6832438035902242,
+      "median_round_trip_ratio": 0.8518518518518519,
+      "wash_volume_usd": 549872.214821246,
+      "wash_volume_share_pct": 25.751422590125866,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x8a6c6811e8937f9e8afc1b9249fa540262c30b3f",
+          "buy_usd": 133773.66923969498,
+          "sell_usd": 141178.46640476983,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9475500949001336
+        },
+        {
+          "address": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+          "buy_usd": 122363.64783975438,
+          "sell_usd": 133613.47406059245,
+          "trade_count": 1677,
+          "round_trip_ratio": 0.9158032054780915
+        },
+        {
+          "address": "0x0eb75bf6f54794a83bd26095811f30b530161f17",
+          "buy_usd": 84609.35557116295,
+          "sell_usd": 87616.46368506359,
+          "trade_count": 198,
+          "round_trip_ratio": 0.9656787321991257
+        },
+        {
+          "address": "0x6368762641f182e0332713d7992bb0948e696dc8",
+          "buy_usd": 29361.60651949917,
+          "sell_usd": 30986.603779534264,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9475580714944839
+        },
+        {
+          "address": "0x4924c71c054637d76d0a96d6d097a0d95f77f328",
+          "buy_usd": 17146.58289392029,
+          "sell_usd": 18207.0698041066,
+          "trade_count": 15,
+          "round_trip_ratio": 0.9417541141108211
+        },
+        {
+          "address": "0x7aa16fd4fba9a459414a2dbf6985b40b5ca1e126",
+          "buy_usd": 13911.468059722734,
+          "sell_usd": 14681.631814080072,
+          "trade_count": 4,
+          "round_trip_ratio": 0.947542360133379
+        },
+        {
+          "address": "0xd2b5a4be2eb6be50a91a413b6f71ee222143b7b3",
+          "buy_usd": 12800.824240524997,
+          "sell_usd": 13509.298277729866,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9475565626992787
+        },
+        {
+          "address": "0x1ba2b1137313b248b03a9be40093b23d7e96d212",
+          "buy_usd": 10863.524076525511,
+          "sell_usd": 11923.491333932046,
+          "trade_count": 277,
+          "round_trip_ratio": 0.9111026101566355
+        },
+        {
+          "address": "0xda5fff24aa9d889d6366da205029c73093102e9b",
+          "buy_usd": 10705.396034750756,
+          "sell_usd": 11297.77556884443,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9475667107667404
+        },
+        {
+          "address": "0x99bc51744769e9c198aa8776e9a6fa7d664d64bb",
+          "buy_usd": 8513.418528744704,
+          "sell_usd": 9358.634892162505,
+          "trade_count": 15,
+          "round_trip_ratio": 0.9096859346307401
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xc632d4b9a33b093c15a28a23401e16c438c25debe936c9bc89ea045079893460",
+      "market_id": "1919421",
+      "title": "US x Iran permanent peace deal by April 30, 2026?",
+      "volume_usd": 3955873.1784697897,
+      "trades": 23785,
+      "unique_wallets": 3042,
+      "distinct_buyers": 2734,
+      "distinct_sellers": 3040,
+      "trades_per_wallet": 7.8188691650230115,
+      "avg_trade_usd": 166.31798101617784,
+      "both_sides_pct": 89.80933596318211,
+      "round_trip_wallets": 787,
+      "round_trip_share_pct": 25.871137409598948,
+      "avg_round_trip_ratio": 0.4437405310525931,
+      "median_round_trip_ratio": 0.26694246421841733,
+      "wash_volume_usd": 143998.1749049783,
+      "wash_volume_share_pct": 7.280222009578156,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x3a8aa345d5db7ec5138298c8c4f4540259be7699",
+          "buy_usd": 29595.61811685562,
+          "sell_usd": 29595.61811685562,
+          "trade_count": 3,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x30abf2901b44fe7540df1d717ba1bbe355473e72",
+          "buy_usd": 11013.155591983437,
+          "sell_usd": 11013.155591983437,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xd10f60b88b8528db901b0fb7aecc07aa820cf12f",
+          "buy_usd": 10701.895676612634,
+          "sell_usd": 10701.895676612634,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xfb476f387cc7c45e00639d50d6773ef24da60eca",
+          "buy_usd": 3364.7403061515233,
+          "sell_usd": 3364.7403061515233,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xab87993f2e56f7e96545ad0b59714c25c75cbdde",
+          "buy_usd": 3199.4575930807114,
+          "sell_usd": 3199.4575930807114,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x34ab33da0f9576174aef6996ebae64b7d759f1db",
+          "buy_usd": 2959.1154125332832,
+          "sell_usd": 3150.0448778271675,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9393883348653803
+        },
+        {
+          "address": "0x25343a70aab7f3616408c454f9d372a213529296",
+          "buy_usd": 2782.3221132222748,
+          "sell_usd": 2782.3221132222748,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xdfe3fedc5c7679be42c3d393e99d4b55247b73c4",
+          "buy_usd": 2522.640079757309,
+          "sell_usd": 2577.8293702331543,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9785907899440011
+        },
+        {
+          "address": "0x981205e2d5d6cca7e01d9ef248515444cdd0644f",
+          "buy_usd": 2419.7264059318322,
+          "sell_usd": 2419.7264059318322,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x5a223238b202d67c8bcf500cbb0e886813e917a6",
+          "buy_usd": 2418.3696414882684,
+          "sell_usd": 2648.688762209117,
+          "trade_count": 14,
+          "round_trip_ratio": 0.9130440978921385
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x8a0126f054ea5a965d01a6204e62ed2f221419814e1f7172d9c60c7ac55423b3",
+      "market_id": "2069817",
+      "title": "Will Trump dance today?",
+      "volume_usd": 3798746.4087794884,
+      "trades": 3749,
+      "unique_wallets": 875,
+      "distinct_buyers": 751,
+      "distinct_sellers": 873,
+      "trades_per_wallet": 4.284571428571429,
+      "avg_trade_usd": 1013.2692474738566,
+      "both_sides_pct": 85.6,
+      "round_trip_wallets": 41,
+      "round_trip_share_pct": 4.685714285714285,
+      "avg_round_trip_ratio": 0.11069332760267103,
+      "median_round_trip_ratio": 0.007049345420765094,
+      "wash_volume_usd": 10734.223829208042,
+      "wash_volume_share_pct": 0.5651455861544006,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x26ead8311da3042c642fdcc361b5ba90c74fe315",
+          "buy_usd": 5984.119630376529,
+          "sell_usd": 5986.0568464151565,
+          "trade_count": 6,
+          "round_trip_ratio": 0.9996763786097709
+        },
+        {
+          "address": "0x83bef50fa413c77cea078581ec9eb80556dff3db",
+          "buy_usd": 2255.492145964641,
+          "sell_usd": 2255.492145964641,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x735a1fd8ca7a400a0df5ced14432c783a8ce4917",
+          "buy_usd": 1718.7111324954985,
+          "sell_usd": 1718.7111324954985,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x764993e0e317ce49c7581e6441f72135d4fc1adf",
+          "buy_usd": 296.87510830163956,
+          "sell_usd": 296.87510830163956,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x2c45f2be0c74bf01580a4b558bb26979d6e64790",
+          "buy_usd": 97.79816637349128,
+          "sell_usd": 97.79816637349128,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x05ddbe2edc2fcb293eb149028f45e93cec14305c",
+          "buy_usd": 80.31409457916672,
+          "sell_usd": 86.937682999891,
+          "trade_count": 14,
+          "round_trip_ratio": 0.9238122274234916
+        },
+        {
+          "address": "0x8e59d10dd6d4c80e2a0843d1e8297603328bcc2e",
+          "buy_usd": 32.02833738421512,
+          "sell_usd": 32.02833738421512,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xd832d1ecb3e88723db5eb9a81a8a227648b267e0",
+          "buy_usd": 30.007751371675493,
+          "sell_usd": 30.007751371675493,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x3d22526152538eff4973af0b2de3f5b8c591cc0f",
+          "buy_usd": 29.98728969453466,
+          "sell_usd": 29.98728969453466,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x5c0b9ee4a45a9fcaa5490f395e47385fe3944d31",
+          "buy_usd": 25.026852449927567,
+          "sell_usd": 26.019872436675787,
+          "trade_count": 8,
+          "round_trip_ratio": 0.9618360931951178
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xdb3ce2f9d87b3702f409f95409b876e47fb1dcdaf6ff0f4ab91de5d7443ddd7b",
+      "market_id": "2023039",
+      "title": "Thunder vs. Suns",
+      "volume_usd": 3689429.6400646837,
+      "trades": 12483,
+      "unique_wallets": 2083,
+      "distinct_buyers": 1844,
+      "distinct_sellers": 2082,
+      "trades_per_wallet": 5.99279884781565,
+      "avg_trade_usd": 295.55632781099763,
+      "both_sides_pct": 88.4781565050408,
+      "round_trip_wallets": 308,
+      "round_trip_share_pct": 14.786365818530964,
+      "avg_round_trip_ratio": 0.45137866322795195,
+      "median_round_trip_ratio": 0.2987012987012987,
+      "wash_volume_usd": 111877.36222646174,
+      "wash_volume_share_pct": 6.064751093857439,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x63040aeb337861755eeed2c97dfe3e31a64bc7e5",
+          "buy_usd": 43619.75945326777,
+          "sell_usd": 45320.4073783888,
+          "trade_count": 137,
+          "round_trip_ratio": 0.9624750079821217
+        },
+        {
+          "address": "0xcb1664d142672b4007a9a19238f88a5bf68f96b5",
+          "buy_usd": 9285.748282417228,
+          "sell_usd": 9369.859469090869,
+          "trade_count": 13,
+          "round_trip_ratio": 0.9910232179093929
+        },
+        {
+          "address": "0xdcbf7a02f2c66d4fae91809ad38824c12242d37f",
+          "buy_usd": 5363.433626471921,
+          "sell_usd": 5534.010542307207,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9691766189219853
+        },
+        {
+          "address": "0x3354c1ef2d89dd8ae5e5c61b829411e356ed5042",
+          "buy_usd": 4780.968123415105,
+          "sell_usd": 4933.426084705936,
+          "trade_count": 10,
+          "round_trip_ratio": 0.9690969402048073
+        },
+        {
+          "address": "0xe3d4edebaf92c9b4d596f851bae62675ade1884e",
+          "buy_usd": 4012.4805165028574,
+          "sell_usd": 4163.089961564874,
+          "trade_count": 35,
+          "round_trip_ratio": 0.9638226782384006
+        },
+        {
+          "address": "0x42f30b70bb4979d57ee2c321c692bf20afa45d8e",
+          "buy_usd": 3763.5845492461026,
+          "sell_usd": 3763.5845492461026,
+          "trade_count": 8,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xb3cfe7615d64db8dfa743a1b1a2b976911460ebd",
+          "buy_usd": 2898.168825781605,
+          "sell_usd": 2898.168825781605,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x72f3969951f9239992f5e832b9d3a407b3f692d6",
+          "buy_usd": 2528.279655781549,
+          "sell_usd": 2528.279655781549,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x98696f3abc957a9aefd7b34f4d2dea15f2b713fe",
+          "buy_usd": 2292.0945795936386,
+          "sell_usd": 2494.9586270320215,
+          "trade_count": 11,
+          "round_trip_ratio": 0.9186904162496242
+        },
+        {
+          "address": "0x630e75f26ea6270a206f55dc360341ad59023a86",
+          "buy_usd": 2120.7348694143357,
+          "sell_usd": 2156.7429804143967,
+          "trade_count": 5,
+          "round_trip_ratio": 0.9833044032937377
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x3ed7d0d0d8d4d94bb5ac6f6e435be73772672c982ebb9c7092b8b8ec252ae4f8",
+      "market_id": "2043792",
+      "title": "Thunder vs. Suns",
+      "volume_usd": 2923792.0065010586,
+      "trades": 19103,
+      "unique_wallets": 3252,
+      "distinct_buyers": 2991,
+      "distinct_sellers": 3251,
+      "trades_per_wallet": 5.874231242312423,
+      "avg_trade_usd": 153.05407561645075,
+      "both_sides_pct": 91.94341943419434,
+      "round_trip_wallets": 376,
+      "round_trip_share_pct": 11.562115621156211,
+      "avg_round_trip_ratio": 0.381625264011745,
+      "median_round_trip_ratio": 0.2345679385346347,
+      "wash_volume_usd": 67552.6587083198,
+      "wash_volume_share_pct": 4.6208935901128605,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x63040aeb337861755eeed2c97dfe3e31a64bc7e5",
+          "buy_usd": 33476.76007403609,
+          "sell_usd": 36910.7419709618,
+          "trade_count": 239,
+          "round_trip_ratio": 0.9069652433530794
+        },
+        {
+          "address": "0xd85ac18512462239db610b82ca61352123181d03",
+          "buy_usd": 5641.433915533136,
+          "sell_usd": 5641.433915533136,
+          "trade_count": 6,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x5b50d52fb2f16f835e276adef4bc839f7a67e9ce",
+          "buy_usd": 2219.536847296357,
+          "sell_usd": 2219.536847296357,
+          "trade_count": 3,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x687d8cf19d873aed1957e61a3f2092d4721ce28b",
+          "buy_usd": 1910.8580493233694,
+          "sell_usd": 2111.550358321477,
+          "trade_count": 7,
+          "round_trip_ratio": 0.9049549975414072
+        },
+        {
+          "address": "0x942d35aa3ba07b2246d1279f64c3d24fcf80896c",
+          "buy_usd": 1479.9293271994363,
+          "sell_usd": 1553.658467522747,
+          "trade_count": 39,
+          "round_trip_ratio": 0.9525448212303254
+        },
+        {
+          "address": "0x1ee2de40ba279f44968e47938c36535ef0498a14",
+          "buy_usd": 1317.5165849554837,
+          "sell_usd": 1437.2572811209857,
+          "trade_count": 5,
+          "round_trip_ratio": 0.916688057358728
+        },
+        {
+          "address": "0xbddf201239484be9f66325a466202792259d5964",
+          "buy_usd": 1194.7932369925556,
+          "sell_usd": 1260.8215798735891,
+          "trade_count": 6,
+          "round_trip_ratio": 0.9476307005407906
+        },
+        {
+          "address": "0x25003a0f4eecfa2bed589225a8ff3120262e1e0f",
+          "buy_usd": 1214.7450370954753,
+          "sell_usd": 1125.8201116392147,
+          "trade_count": 18,
+          "round_trip_ratio": 0.9267953992478247
+        },
+        {
+          "address": "0x9a5696bd45b7c42a8e8a47e42da9e6535897fbdc",
+          "buy_usd": 928.8411860663717,
+          "sell_usd": 1000.3534535428112,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9285129998570261
+        },
+        {
+          "address": "0x161a7f666ca49d592848cf415b42f49a84714103",
+          "buy_usd": 922.1157090407396,
+          "sell_usd": 969.2280229034568,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9513919193941733
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x33eda65bb4b56f40b2edb8277b6a564d2cebb519c79a0403d0819ea3b26b573d",
+      "market_id": "2086543",
+      "title": "Golden Knights vs. Utah",
+      "volume_usd": 2876814.498375393,
+      "trades": 12957,
+      "unique_wallets": 1773,
+      "distinct_buyers": 1586,
+      "distinct_sellers": 1772,
+      "trades_per_wallet": 7.307952622673435,
+      "avg_trade_usd": 222.0278226731028,
+      "both_sides_pct": 89.39650310208685,
+      "round_trip_wallets": 510,
+      "round_trip_share_pct": 28.76480541455161,
+      "avg_round_trip_ratio": 0.7387387584579068,
+      "median_round_trip_ratio": 0.851851851851852,
+      "wash_volume_usd": 205856.5851906372,
+      "wash_volume_share_pct": 14.311425731960782,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x333da5f43ea268ec10fe32a4867c28d56535134e",
+          "buy_usd": 67687.68424991368,
+          "sell_usd": 71122.92692511663,
+          "trade_count": 35,
+          "round_trip_ratio": 0.9516999254147708
+        },
+        {
+          "address": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+          "buy_usd": 24887.286404723458,
+          "sell_usd": 24290.79743083325,
+          "trade_count": 321,
+          "round_trip_ratio": 0.9760323819885401
+        },
+        {
+          "address": "0xaff389b0c6e066057c44c25fae7277880b276ecc",
+          "buy_usd": 20169.83354416766,
+          "sell_usd": 20694.049405055026,
+          "trade_count": 216,
+          "round_trip_ratio": 0.9746682802081591
+        },
+        {
+          "address": "0x01a5f42cd06bdf0d36f590c8a7cad2eccdb4312e",
+          "buy_usd": 11535.360868806663,
+          "sell_usd": 12173.489023513132,
+          "trade_count": 4,
+          "round_trip_ratio": 0.947580504366996
+        },
+        {
+          "address": "0x6b91e8dd1e3498077cffef62299512a9910f06c4",
+          "buy_usd": 10742.302516898084,
+          "sell_usd": 11338.014136757907,
+          "trade_count": 12,
+          "round_trip_ratio": 0.9474589101164972
+        },
+        {
+          "address": "0xa1e49df328c092e2ddee81631265712009cc4f8a",
+          "buy_usd": 4696.784757540758,
+          "sell_usd": 4828.49311703109,
+          "trade_count": 8,
+          "round_trip_ratio": 0.9727226784220174
+        },
+        {
+          "address": "0x19d0d4bf908eec78dcbc17b96f04ce0bd9d8e11c",
+          "buy_usd": 3414.881321930432,
+          "sell_usd": 3537.015786793124,
+          "trade_count": 8,
+          "round_trip_ratio": 0.9654696297034551
+        },
+        {
+          "address": "0x62390f3a385354165fb2b459f245a55253bd1d79",
+          "buy_usd": 3068.3698775351504,
+          "sell_usd": 3283.593964028668,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9344547197822665
+        },
+        {
+          "address": "0xfed827949849022af676da4c600de5b2f0959dd0",
+          "buy_usd": 2785.166552235471,
+          "sell_usd": 2878.4843907747136,
+          "trade_count": 6,
+          "round_trip_ratio": 0.9675809120805665
+        },
+        {
+          "address": "0x2c558aec35eebff476935d803474dc08301497d4",
+          "buy_usd": 2245.139324606056,
+          "sell_usd": 2297.1813691016205,
+          "trade_count": 19,
+          "round_trip_ratio": 0.9773452609377914
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x314bc3328bf5dce52401caad2a9d75b0f4c6bf562d506aacbd0c1c35da1ebd82",
+      "market_id": "1540766",
+      "title": "Strait of Hormuz traffic returns to normal by April 30?",
+      "volume_usd": 2684805.114270464,
+      "trades": 11287,
+      "unique_wallets": 2035,
+      "distinct_buyers": 1884,
+      "distinct_sellers": 2032,
+      "trades_per_wallet": 5.546437346437346,
+      "avg_trade_usd": 237.86702527425038,
+      "both_sides_pct": 92.53071253071253,
+      "round_trip_wallets": 597,
+      "round_trip_share_pct": 29.33660933660934,
+      "avg_round_trip_ratio": 0.4283915432818235,
+      "median_round_trip_ratio": 0.02403272038162094,
+      "wash_volume_usd": 199688.39893983572,
+      "wash_volume_share_pct": 14.875448342856467,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xe87f2c8db31af60d9b8fb28bc390fd891cb67d85",
+          "buy_usd": 31215.33088548063,
+          "sell_usd": 31215.33088548063,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x647c4b65e8a4a322e52f0d08d864fac7c95d8703",
+          "buy_usd": 13231.947720686345,
+          "sell_usd": 13231.947720686345,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xdf5c03d17f3da1042215ab9d0e8e86f7aad1bf77",
+          "buy_usd": 12641.100792803763,
+          "sell_usd": 12641.100792803763,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x58aa47a2e3e0396f8c09259d87990db12e56a481",
+          "buy_usd": 11069.056470688463,
+          "sell_usd": 11069.056470688463,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x326561306aa31c91f80e65b764b1871581c50bc5",
+          "buy_usd": 9890.650524906692,
+          "sell_usd": 9890.650524906692,
+          "trade_count": 3,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x2fb8717f9f5074b5bfeee3df29cb5b245246515d",
+          "buy_usd": 6953.759336189589,
+          "sell_usd": 6953.759336189589,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x997a313dd6595899c4bb2ca54c2b870123b04cbe",
+          "buy_usd": 6466.169644929246,
+          "sell_usd": 6608.935607171635,
+          "trade_count": 33,
+          "round_trip_ratio": 0.9783980400584524
+        },
+        {
+          "address": "0x3e27b4fc18d61173110f6edb21e107bc34819890",
+          "buy_usd": 5991.288373515472,
+          "sell_usd": 5991.288373515472,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x5dca425df2c5ab84fea200c1ab55c181275c87d0",
+          "buy_usd": 5830.284453555402,
+          "sell_usd": 5830.284453555402,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xb10047d6a254b2ebb306d7a7d13bf59171ab6461",
+          "buy_usd": 4784.437315895348,
+          "sell_usd": 4784.437315895348,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xd1e44ec35dd52ecede0cbbe33360acf4ace0ff7f55b8775b79b5e0a7aa35dbab",
+      "market_id": "2024079",
+      "title": "Indian Premier League: Lucknow Super Giants vs Kolkata Knight Riders",
+      "volume_usd": 2645883.5685004657,
+      "trades": 26149,
+      "unique_wallets": 1814,
+      "distinct_buyers": 1695,
+      "distinct_sellers": 1813,
+      "trades_per_wallet": 14.415104740904079,
+      "avg_trade_usd": 101.18488540672553,
+      "both_sides_pct": 93.38478500551268,
+      "round_trip_wallets": 445,
+      "round_trip_share_pct": 24.531422271223814,
+      "avg_round_trip_ratio": 0.667249110850894,
+      "median_round_trip_ratio": 0.7239965850555985,
+      "wash_volume_usd": 273433.2357333915,
+      "wash_volume_share_pct": 20.668576575979696,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x10ff6cd4b1b5669d4ca87faebae0c869ad315088",
+          "buy_usd": 100939.6221291466,
+          "sell_usd": 101185.18823151055,
+          "trade_count": 1239,
+          "round_trip_ratio": 0.9975731022824992
+        },
+        {
+          "address": "0x2312cffb003d78340b49859e8feb8b52e1d7016f",
+          "buy_usd": 32775.91254638658,
+          "sell_usd": 30870.965529040288,
+          "trade_count": 55,
+          "round_trip_ratio": 0.9418796649933
+        },
+        {
+          "address": "0xb75a3d001d86e41c6bd8e96723a5964e111c8ef3",
+          "buy_usd": 24653.48720665014,
+          "sell_usd": 23220.042608601674,
+          "trade_count": 208,
+          "round_trip_ratio": 0.9418563148477509
+        },
+        {
+          "address": "0xc294ebb34421f7ba2f6965d8fecd345f61c5570e",
+          "buy_usd": 14105.010585369515,
+          "sell_usd": 13185.53131061976,
+          "trade_count": 5,
+          "round_trip_ratio": 0.9348118692159303
+        },
+        {
+          "address": "0x29abf7a025ffd8f904a06b193ef963bc9788a640",
+          "buy_usd": 10136.900848434783,
+          "sell_usd": 11079.843240993589,
+          "trade_count": 66,
+          "round_trip_ratio": 0.9148956919290993
+        },
+        {
+          "address": "0xf40afea6d8f8c47ea4fcaf49772f1325de1bda13",
+          "buy_usd": 8485.53965376942,
+          "sell_usd": 9411.157872251399,
+          "trade_count": 61,
+          "round_trip_ratio": 0.9016467228531843
+        },
+        {
+          "address": "0xe020bbd753c162c0b4f1f360bb68c6778da4ff13",
+          "buy_usd": 7665.73015606905,
+          "sell_usd": 8159.592356647207,
+          "trade_count": 69,
+          "round_trip_ratio": 0.939474647875536
+        },
+        {
+          "address": "0xd27cc742d023d06ef633a4c880cf1ff1836ec081",
+          "buy_usd": 6874.551895328882,
+          "sell_usd": 6946.514134117487,
+          "trade_count": 9,
+          "round_trip_ratio": 0.9896405251037833
+        },
+        {
+          "address": "0xd50caddb396e5fa6a34361a87b1763de7d4376c3",
+          "buy_usd": 4785.119965814918,
+          "sell_usd": 5078.643155614099,
+          "trade_count": 10,
+          "round_trip_ratio": 0.9422044075936482
+        },
+        {
+          "address": "0xf00e1b31c2209350209891ce741e06ca9d624733",
+          "buy_usd": 4509.196023638016,
+          "sell_usd": 4516.691900904948,
+          "trade_count": 9,
+          "round_trip_ratio": 0.9983404054490789
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xf3976985f0370c241a488bc709921b5d725f7e6d320c4977e2b8f8d6c5fea658",
+      "market_id": "2006857",
+      "title": "Penguins vs. Flyers",
+      "volume_usd": 2278175.2792621474,
+      "trades": 10786,
+      "unique_wallets": 1619,
+      "distinct_buyers": 1454,
+      "distinct_sellers": 1618,
+      "trades_per_wallet": 6.66213712168005,
+      "avg_trade_usd": 211.21595394605484,
+      "both_sides_pct": 89.7467572575664,
+      "round_trip_wallets": 403,
+      "round_trip_share_pct": 24.891908585546634,
+      "avg_round_trip_ratio": 0.7073940336692675,
+      "median_round_trip_ratio": 0.8518518851851885,
+      "wash_volume_usd": 134392.10967749808,
+      "wash_volume_share_pct": 11.79822385931822,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x230287e270f04ba48df3162c5f7de6bdb8a0d6d2",
+          "buy_usd": 25965.870275228637,
+          "sell_usd": 24634.279206101226,
+          "trade_count": 30,
+          "round_trip_ratio": 0.9487176414650063
+        },
+        {
+          "address": "0x5d1d9cfd66ee3068c2a8a57dedf1e1b006dcafd2",
+          "buy_usd": 23501.234192293017,
+          "sell_usd": 25075.837151648295,
+          "trade_count": 57,
+          "round_trip_ratio": 0.937206365241857
+        },
+        {
+          "address": "0x32ccd9015a900fde62040162a04bedf093c668b3",
+          "buy_usd": 16164.018736000542,
+          "sell_usd": 15403.610679223197,
+          "trade_count": 40,
+          "round_trip_ratio": 0.9529567449038052
+        },
+        {
+          "address": "0x6815040a7176c958e6ff8818bfe188e80dbd9edb",
+          "buy_usd": 13140.34801525146,
+          "sell_usd": 14186.548018028123,
+          "trade_count": 50,
+          "round_trip_ratio": 0.9262540822864617
+        },
+        {
+          "address": "0xd1001f4ef07ee37774934a8bc0083185ef6b853d",
+          "buy_usd": 12694.102357265707,
+          "sell_usd": 12123.94202326791,
+          "trade_count": 29,
+          "round_trip_ratio": 0.9550846276521904
+        },
+        {
+          "address": "0x36257cb65f199caa86f7d30625bbc1250a981187",
+          "buy_usd": 5648.15295955406,
+          "sell_usd": 5500.999566892337,
+          "trade_count": 11,
+          "round_trip_ratio": 0.9739466346404788
+        },
+        {
+          "address": "0x6b90737f7527e6a4cb4773acb3b73c0fb58ef361",
+          "buy_usd": 4394.109210352033,
+          "sell_usd": 4624.764016143212,
+          "trade_count": 19,
+          "round_trip_ratio": 0.9501261458993249
+        },
+        {
+          "address": "0xb19f7b2677adf5cf40f499514607238ce406dd0e",
+          "buy_usd": 3571.955167683317,
+          "sell_usd": 3770.7583865643683,
+          "trade_count": 22,
+          "round_trip_ratio": 0.947277656508195
+        },
+        {
+          "address": "0x2c558aec35eebff476935d803474dc08301497d4",
+          "buy_usd": 3248.7184124722435,
+          "sell_usd": 3579.4211577434535,
+          "trade_count": 10,
+          "round_trip_ratio": 0.9076099931532806
+        },
+        {
+          "address": "0x3354c1ef2d89dd8ae5e5c61b829411e356ed5042",
+          "buy_usd": 2384.595358998216,
+          "sell_usd": 2600.662318292799,
+          "trade_count": 18,
+          "round_trip_ratio": 0.9169184873503994
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x9e6393193300227651b95216af487f412913803e04bb96140ab65ef189078b02",
+      "market_id": "1953310",
+      "title": "Will Paris Saint-Germain FC win on 2026-04-25?",
+      "volume_usd": 2233265.8036054852,
+      "trades": 3114,
+      "unique_wallets": 702,
+      "distinct_buyers": 579,
+      "distinct_sellers": 701,
+      "trades_per_wallet": 4.435897435897436,
+      "avg_trade_usd": 717.1694937718321,
+      "both_sides_pct": 82.33618233618233,
+      "round_trip_wallets": 113,
+      "round_trip_share_pct": 16.096866096866098,
+      "avg_round_trip_ratio": 0.5015276200198151,
+      "median_round_trip_ratio": 0.4871555600621975,
+      "wash_volume_usd": 21132.924386648847,
+      "wash_volume_share_pct": 1.8925579169779878,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x8310308a509afb014a76922c21334b629ea3c875",
+          "buy_usd": 11189.442212830972,
+          "sell_usd": 11512.701739293529,
+          "trade_count": 21,
+          "round_trip_ratio": 0.9719214886494234
+        },
+        {
+          "address": "0x7587abc4b039b89c8a8f9ab592b41e4ecf963afe",
+          "buy_usd": 2084.027898168386,
+          "sell_usd": 2084.0278981683864,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9999999999999998
+        },
+        {
+          "address": "0x0a590fb25e8c6f6e2609c238e06b1c55cadaba82",
+          "buy_usd": 1515.3929048792338,
+          "sell_usd": 1515.3929048792338,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x98696f3abc957a9aefd7b34f4d2dea15f2b713fe",
+          "buy_usd": 604.8486432335833,
+          "sell_usd": 604.8486432335833,
+          "trade_count": 5,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xca20c45f2bc0c4fd37d87e4c74b0596867b5d3c4",
+          "buy_usd": 600.0703076387426,
+          "sell_usd": 600.0703076387426,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x00632523fd701f7ea73601ee23cd7ff76e3cd005",
+          "buy_usd": 383.04119240465815,
+          "sell_usd": 383.04119240465815,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x0a4c87fa284ca94d63680d634a39f209e8c01940",
+          "buy_usd": 377.18667458601954,
+          "sell_usd": 377.1866745860195,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9999999999999999
+        },
+        {
+          "address": "0xf5cb525ea0d94591a527cad8bb1583d99a4a76f1",
+          "buy_usd": 334.3048642468186,
+          "sell_usd": 334.3048642468186,
+          "trade_count": 6,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x764f3045794e83b5fca2983e28700c2abefb6b8a",
+          "buy_usd": 324.3539579988463,
+          "sell_usd": 324.3539579988463,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x3de30fce1851346e966f6e4ec6d562d105542fc5",
+          "buy_usd": 225.22020709991455,
+          "sell_usd": 225.22020709991455,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xb5c32a9acd39848acad4913ac4cd49c5de2afcc9d23a8a7ba2419375fab87409",
+      "market_id": "558943",
+      "title": "Will USA win the 2026 FIFA World Cup?",
+      "volume_usd": 2207302.3688464076,
+      "trades": 3862,
+      "unique_wallets": 544,
+      "distinct_buyers": 506,
+      "distinct_sellers": 542,
+      "trades_per_wallet": 7.099264705882353,
+      "avg_trade_usd": 571.5438552165737,
+      "both_sides_pct": 92.64705882352942,
+      "round_trip_wallets": 135,
+      "round_trip_share_pct": 24.816176470588236,
+      "avg_round_trip_ratio": 0.3275156842364144,
+      "median_round_trip_ratio": 0.013171225937183383,
+      "wash_volume_usd": 4128.60843398683,
+      "wash_volume_share_pct": 0.37408635013104674,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xf49ce459b52f60b70ce0fe9aa6203e6bf90f9786",
+          "buy_usd": 1299.4533360004425,
+          "sell_usd": 1299.4533360004425,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x6b166fa0d8c6b093661c01fa36e8dc340fde7b15",
+          "buy_usd": 199.68662229982985,
+          "sell_usd": 199.68662330031395,
+          "trade_count": 2,
+          "round_trip_ratio": 0.9999999949897289
+        },
+        {
+          "address": "0x9ffdb5e6412f4dacafb50ad726ddec9a033ba366",
+          "buy_usd": 192.31045141577567,
+          "sell_usd": 192.31045441608427,
+          "trade_count": 10,
+          "round_trip_ratio": 0.9999999843986194
+        },
+        {
+          "address": "0x182571aa6b61d0ee98d2713c98e176cb9563c651",
+          "buy_usd": 161.63100115486748,
+          "sell_usd": 161.63100315599422,
+          "trade_count": 6,
+          "round_trip_ratio": 0.9999999876191652
+        },
+        {
+          "address": "0x59c7fd3c203ee9c6d5ee9a05863e80c2598f4ccc",
+          "buy_usd": 153.41124632358552,
+          "sell_usd": 153.41124632358552,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xa323eeafb06792b39bd35d106bf0ebe55edbe0ee",
+          "buy_usd": 140.19312858581543,
+          "sell_usd": 140.19312858581543,
+          "trade_count": 3,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x9cf8f29b7b584ea13bfc6e23cae33dd8c01b7f09",
+          "buy_usd": 129.98168363114237,
+          "sell_usd": 129.98168363114237,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x765de28ad841bd6db7c7d8141960ae4c564e2e22",
+          "buy_usd": 119.99581110477448,
+          "sell_usd": 119.99581110477448,
+          "trade_count": 14,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xaaa7529e2a4faf294e6a7cbfe2a26e17b722e4ad",
+          "buy_usd": 100.04409451576389,
+          "sell_usd": 100.04409451576389,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x4a7dd1c20400c743c811a80545f74caf3395695f",
+          "buy_usd": 99.97991253478324,
+          "sell_usd": 99.97991453561784,
+          "trade_count": 6,
+          "round_trip_ratio": 0.9999999799876345
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x7af8f44184c37b7719e85d480adef1ed7f8a242cf030462b07022bcdc41e6519",
+      "market_id": "2034709",
+      "title": "Indian Premier League: Delhi Capitals vs Royal Challengers Bengaluru",
+      "volume_usd": 2172985.2138583153,
+      "trades": 9106,
+      "unique_wallets": 1490,
+      "distinct_buyers": 1345,
+      "distinct_sellers": 1489,
+      "trades_per_wallet": 6.111409395973155,
+      "avg_trade_usd": 238.6322439993757,
+      "both_sides_pct": 90.20134228187919,
+      "round_trip_wallets": 199,
+      "round_trip_share_pct": 13.355704697986578,
+      "avg_round_trip_ratio": 0.44095213833034574,
+      "median_round_trip_ratio": 0.36937683559759565,
+      "wash_volume_usd": 136597.967673429,
+      "wash_volume_share_pct": 12.572378937718401,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xa4b7b1814b0da33f2b61be4939976898aa476008",
+          "buy_usd": 93922.9306966284,
+          "sell_usd": 101212.32725707795,
+          "trade_count": 275,
+          "round_trip_ratio": 0.9279791626376244
+        },
+        {
+          "address": "0xb5db6abf19904c4f18daa9bcd753edb99b1f5800",
+          "buy_usd": 20228.489488430816,
+          "sell_usd": 20459.668697381036,
+          "trade_count": 7,
+          "round_trip_ratio": 0.9887007354630424
+        },
+        {
+          "address": "0xdf842eff2bb40311bfb3b29b2bd8eaa47affb094",
+          "buy_usd": 2090.752946364649,
+          "sell_usd": 2096.8932462235557,
+          "trade_count": 6,
+          "round_trip_ratio": 0.9970717155630285
+        },
+        {
+          "address": "0xec022e73af9ed96802b986a052e6931ed5813d2c",
+          "buy_usd": 1659.9478402658697,
+          "sell_usd": 1718.374851350355,
+          "trade_count": 7,
+          "round_trip_ratio": 0.9659986812315302
+        },
+        {
+          "address": "0x31ccf2e617942cd11354f254a84a172f965e4d0e",
+          "buy_usd": 1564.5515820007681,
+          "sell_usd": 1711.3425840180794,
+          "trade_count": 34,
+          "round_trip_ratio": 0.9142246541468868
+        },
+        {
+          "address": "0xe020bbd753c162c0b4f1f360bb68c6778da4ff13",
+          "buy_usd": 1000.2479533217697,
+          "sell_usd": 1000.2479533217697,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x79ce86143f443786cb5c119b218dd79bc1d7ed50",
+          "buy_usd": 957.1077796947646,
+          "sell_usd": 1055.2688314780162,
+          "trade_count": 10,
+          "round_trip_ratio": 0.9069800520444004
+        },
+        {
+          "address": "0x63c3f4f7db4f60f92a79876bf5c144aac1210a43",
+          "buy_usd": 881.4912573336519,
+          "sell_usd": 881.4912573336519,
+          "trade_count": 10,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xc409e2d8060dcf7cfafb4d6ec03d2ca57cc03387",
+          "buy_usd": 878.883516071018,
+          "sell_usd": 830.9687087457974,
+          "trade_count": 11,
+          "round_trip_ratio": 0.9454821868324256
+        },
+        {
+          "address": "0xb06b168f7e2907fa7291f4c25899bedba0e5023b",
+          "buy_usd": 748.8542435902032,
+          "sell_usd": 748.8542435902032,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x24620b6b119475d0aeecb0c802a47957be7cce5050896e04e8584750acdd11a0",
+      "market_id": "2006877",
+      "title": "Oilers vs. Ducks",
+      "volume_usd": 2073212.425194134,
+      "trades": 13974,
+      "unique_wallets": 1832,
+      "distinct_buyers": 1674,
+      "distinct_sellers": 1831,
+      "trades_per_wallet": 7.627729257641922,
+      "avg_trade_usd": 148.3621314723153,
+      "both_sides_pct": 91.32096069868996,
+      "round_trip_wallets": 542,
+      "round_trip_share_pct": 29.58515283842795,
+      "avg_round_trip_ratio": 0.7248968222279387,
+      "median_round_trip_ratio": 0.8518518170795488,
+      "wash_volume_usd": 124006.79283229508,
+      "wash_volume_share_pct": 11.962767666770391,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x558f2f82cf0394c28ce3c8e117ee747aeab51a56",
+          "buy_usd": 12372.967176834869,
+          "sell_usd": 13397.517206824492,
+          "trade_count": 10,
+          "round_trip_ratio": 0.9235268733621979
+        },
+        {
+          "address": "0x9f92d42124e0c5462b456fb041e8be14c7561862",
+          "buy_usd": 12042.779109842777,
+          "sell_usd": 12085.928889935016,
+          "trade_count": 9,
+          "round_trip_ratio": 0.9964297506227946
+        },
+        {
+          "address": "0xa1e49df328c092e2ddee81631265712009cc4f8a",
+          "buy_usd": 12004.678818367478,
+          "sell_usd": 11844.253519972019,
+          "trade_count": 16,
+          "round_trip_ratio": 0.9866364356079228
+        },
+        {
+          "address": "0x146703a8a73ae1dff0f84ba44c45d878858a4372",
+          "buy_usd": 12102.042421421509,
+          "sell_usd": 11636.471310855657,
+          "trade_count": 18,
+          "round_trip_ratio": 0.9615295423405757
+        },
+        {
+          "address": "0x4924c71c054637d76d0a96d6d097a0d95f77f328",
+          "buy_usd": 9670.545392966127,
+          "sell_usd": 9638.366141708157,
+          "trade_count": 33,
+          "round_trip_ratio": 0.9966724471112688
+        },
+        {
+          "address": "0x84cb17a50bc2487e8d64029783c3d2abcba328ad",
+          "buy_usd": 4505.581784461522,
+          "sell_usd": 5000.383256865829,
+          "trade_count": 15,
+          "round_trip_ratio": 0.9010472903802095
+        },
+        {
+          "address": "0x01a5f42cd06bdf0d36f590c8a7cad2eccdb4312e",
+          "buy_usd": 3625.0824418658594,
+          "sell_usd": 4000.7000441469313,
+          "trade_count": 17,
+          "round_trip_ratio": 0.9061120308605479
+        },
+        {
+          "address": "0xd7e84fca6aff21399566c6e6d5b062ca93bc4f4b",
+          "buy_usd": 2890.653943135027,
+          "sell_usd": 2807.3048238381425,
+          "trade_count": 9,
+          "round_trip_ratio": 0.9711659987890182
+        },
+        {
+          "address": "0x3d3bea59e1d67f6e99e1dde536661de1eedae920",
+          "buy_usd": 2611.261300760129,
+          "sell_usd": 2547.259312980405,
+          "trade_count": 17,
+          "round_trip_ratio": 0.9754900102256739
+        },
+        {
+          "address": "0x2ca1084475eb6d8103617a460400e7c93bcfddcd",
+          "buy_usd": 2262.611528992653,
+          "sell_usd": 2173.881665110588,
+          "trade_count": 2,
+          "round_trip_ratio": 0.9607843137254902
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x06c631d099e74bb15b87db62839d408200e5460fd54128010e02e383b9bc2023",
+      "market_id": "1959320",
+      "title": "US x Iran diplomatic meeting by April 30, 2026?",
+      "volume_usd": 2052697.0267655547,
+      "trades": 14679,
+      "unique_wallets": 2072,
+      "distinct_buyers": 1835,
+      "distinct_sellers": 2070,
+      "trades_per_wallet": 7.08445945945946,
+      "avg_trade_usd": 139.83902355511648,
+      "both_sides_pct": 88.46525096525096,
+      "round_trip_wallets": 504,
+      "round_trip_share_pct": 24.324324324324326,
+      "avg_round_trip_ratio": 0.5274689569898985,
+      "median_round_trip_ratio": 0.47369737070914864,
+      "wash_volume_usd": 179906.1490353618,
+      "wash_volume_share_pct": 17.52875818394309,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xa7715a969f35fea826258fc7b7ce4c95fdf642d1",
+          "buy_usd": 40657.91594656561,
+          "sell_usd": 41978.342609777894,
+          "trade_count": 58,
+          "round_trip_ratio": 0.9685450501110371
+        },
+        {
+          "address": "0xfc2f4f50ce2f6045d35558a5e2d8d4b2ac6610c7",
+          "buy_usd": 15848.734361960709,
+          "sell_usd": 15667.834021189585,
+          "trade_count": 59,
+          "round_trip_ratio": 0.9885858178552533
+        },
+        {
+          "address": "0xc8ec6d4cef5c5fe8409ef69303c37f05b678e8f1",
+          "buy_usd": 15388.605212242668,
+          "sell_usd": 16171.55053871147,
+          "trade_count": 23,
+          "round_trip_ratio": 0.9515850181097609
+        },
+        {
+          "address": "0xd6ddc6559313bcc819f1df1b3647f3930da998ee",
+          "buy_usd": 9087.350422695543,
+          "sell_usd": 8688.655462128518,
+          "trade_count": 436,
+          "round_trip_ratio": 0.9561263798553108
+        },
+        {
+          "address": "0x1c853edd4f57b9e8b52977e04f412407dcf231d4",
+          "buy_usd": 7463.647008279144,
+          "sell_usd": 8109.438538286342,
+          "trade_count": 47,
+          "round_trip_ratio": 0.9203654449123349
+        },
+        {
+          "address": "0xe7f478abde9a924f7c9026b3c0107ee93bd9bc90",
+          "buy_usd": 5374.680170601678,
+          "sell_usd": 5382.083333104921,
+          "trade_count": 9,
+          "round_trip_ratio": 0.998624480141787
+        },
+        {
+          "address": "0xda9126becc96be3598ddd05c4fc06f4093759ffd",
+          "buy_usd": 5357.594278562844,
+          "sell_usd": 4903.254759505691,
+          "trade_count": 234,
+          "round_trip_ratio": 0.915197102386964
+        },
+        {
+          "address": "0x6dd9d5a1fe8021317c477104a0131205ecda8cc1",
+          "buy_usd": 3967.2063015450476,
+          "sell_usd": 4008.071267151883,
+          "trade_count": 8,
+          "round_trip_ratio": 0.989804331589175
+        },
+        {
+          "address": "0xb4253ed325dcf080cb3d5a2e62470922cddfc80b",
+          "buy_usd": 3865.576752239156,
+          "sell_usd": 3853.3670475263207,
+          "trade_count": 165,
+          "round_trip_ratio": 0.9968414274258652
+        },
+        {
+          "address": "0x571581ccb605f35f0af032723cbfc5b3f4a41616",
+          "buy_usd": 3693.05615858941,
+          "sell_usd": 3411.68975179615,
+          "trade_count": 50,
+          "round_trip_ratio": 0.9238120421919795
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xb830af2d67992cc5a00413646ac85e0ef5ee2980d97d0cf7f044b46f40d69a02",
+      "market_id": "1954630",
+      "title": "Will FC Barcelona win on 2026-04-25?",
+      "volume_usd": 2018777.4760847718,
+      "trades": 6092,
+      "unique_wallets": 1421,
+      "distinct_buyers": 1300,
+      "distinct_sellers": 1420,
+      "trades_per_wallet": 4.2871217452498245,
+      "avg_trade_usd": 331.3817262122081,
+      "both_sides_pct": 91.41449683321603,
+      "round_trip_wallets": 510,
+      "round_trip_share_pct": 35.89021815622801,
+      "avg_round_trip_ratio": 0.6902393218841484,
+      "median_round_trip_ratio": 0.8181818327272733,
+      "wash_volume_usd": 152707.0484730875,
+      "wash_volume_share_pct": 15.128665767487002,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+          "buy_usd": 51436.622694482736,
+          "sell_usd": 51185.61914902039,
+          "trade_count": 167,
+          "round_trip_ratio": 0.9951201394587428
+        },
+        {
+          "address": "0xe26cacfaa3f695a2a239e5918936b10d56f188cf",
+          "buy_usd": 19303.685422050905,
+          "sell_usd": 20627.19180002915,
+          "trade_count": 307,
+          "round_trip_ratio": 0.9358368123587053
+        },
+        {
+          "address": "0xee19aef7451370bd7888046fd39467dd398f555e",
+          "buy_usd": 10638.187082787354,
+          "sell_usd": 10638.187082787354,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xade68da44321770e2c8e1543c637ed19d03a63cb",
+          "buy_usd": 5882.698659896851,
+          "sell_usd": 5910.363928992539,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9953191936354411
+        },
+        {
+          "address": "0xd3b5609f6bcf833a4e38f923f86716854593a2a7",
+          "buy_usd": 4763.243152378692,
+          "sell_usd": 5123.584348828949,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9296700957928764
+        },
+        {
+          "address": "0x84ad9c5c547a82ec9a08547b94bd922446e5bfb7",
+          "buy_usd": 4477.071231221571,
+          "sell_usd": 4958.993228836485,
+          "trade_count": 546,
+          "round_trip_ratio": 0.9028185812369044
+        },
+        {
+          "address": "0x62ca7dc910876e188a3418b47df31091c62c1760",
+          "buy_usd": 3504.9603840951922,
+          "sell_usd": 3306.497377981186,
+          "trade_count": 6,
+          "round_trip_ratio": 0.9433765337221524
+        },
+        {
+          "address": "0x8e41d5d4b8ac69e4490f03855a8049ad274acbab",
+          "buy_usd": 3275.6481859723035,
+          "sell_usd": 3275.6481859723035,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x8c95a7968260a697277ffd94ec927e34f5f88a0b",
+          "buy_usd": 3086.4356175338,
+          "sell_usd": 3086.4356175338,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xab72e9d3b61a536319929020a65b604057260888",
+          "buy_usd": 2923.9574545639284,
+          "sell_usd": 2923.9574545639284,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xd3a0a97bdef895b4cd81883ec371257fdee725144bafd52a3ca62864a7b4c900",
+      "market_id": "1965111",
+      "title": "Will Olympique de Marseille win on 2026-04-26?",
+      "volume_usd": 1835146.4282676417,
+      "trades": 6679,
+      "unique_wallets": 1153,
+      "distinct_buyers": 1019,
+      "distinct_sellers": 1152,
+      "trades_per_wallet": 5.792714657415438,
+      "avg_trade_usd": 274.7636514848992,
+      "both_sides_pct": 88.29141370338249,
+      "round_trip_wallets": 310,
+      "round_trip_share_pct": 26.886383347788378,
+      "avg_round_trip_ratio": 0.7596962873395088,
+      "median_round_trip_ratio": 0.8181818181818182,
+      "wash_volume_usd": 43076.10977335854,
+      "wash_volume_share_pct": 4.69456922999021,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xd68430d35d77cfa80e95a3e773aa1c55c137f320",
+          "buy_usd": 7865.2941651319925,
+          "sell_usd": 7865.2941651319925,
+          "trade_count": 3,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x578e354ae9365002ac8eea4baadbe9d8cf95c3c0",
+          "buy_usd": 5678.066649987696,
+          "sell_usd": 6166.020575621127,
+          "trade_count": 14,
+          "round_trip_ratio": 0.9208640451894247
+        },
+        {
+          "address": "0xf3ffa3ec994326736147bed80720bc9e19e235cc",
+          "buy_usd": 2193.2464199146743,
+          "sell_usd": 2193.246419914674,
+          "trade_count": 18,
+          "round_trip_ratio": 0.9999999999999998
+        },
+        {
+          "address": "0xaebf3acc7c9add4928bd218f96de5cf64987e1ca",
+          "buy_usd": 2006.818104734802,
+          "sell_usd": 2068.1672998861313,
+          "trade_count": 9,
+          "round_trip_ratio": 0.9703364446605905
+        },
+        {
+          "address": "0x39f6105a0c05709670cc4e0b29ac8737e66cabe1",
+          "buy_usd": 1879.0863006693257,
+          "sell_usd": 2052.2728250823834,
+          "trade_count": 13,
+          "round_trip_ratio": 0.91561232878182
+        },
+        {
+          "address": "0xd9ffb3396b113304404cf0a64d1c11e8a23279dc",
+          "buy_usd": 1211.834991408063,
+          "sell_usd": 1211.834991408063,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xcd8c741adddcc6d0724fd4bc8c01b42dfd5bf75a",
+          "buy_usd": 1135.1291329349347,
+          "sell_usd": 1225.9702898963822,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9259026440443958
+        },
+        {
+          "address": "0x8361caead05602d64f21cb59aeb2ddf9f535c9c9",
+          "buy_usd": 1028.0975831032863,
+          "sell_usd": 1128.6659999846877,
+          "trade_count": 9,
+          "round_trip_ratio": 0.9108962112061799
+        },
+        {
+          "address": "0x3520f4198a03313718b801421420010be0801fa0",
+          "buy_usd": 1000.2639283668015,
+          "sell_usd": 1000.2639283668015,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xad1972ef00580dd337561751f6da9d4dc6ada7ad",
+          "buy_usd": 933.2138371350584,
+          "sell_usd": 972.4611678599631,
+          "trade_count": 16,
+          "round_trip_ratio": 0.959641236049277
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x5ffb6001758f989dc5a6a9ce6dd78554784e022036e2e7dab37038add592f2a8",
+      "market_id": "573656",
+      "title": "Will Bitcoin hit $150k by December 31, 2026?",
+      "volume_usd": 1807549.1058145843,
+      "trades": 594,
+      "unique_wallets": 121,
+      "distinct_buyers": 100,
+      "distinct_sellers": 119,
+      "trades_per_wallet": 4.909090909090909,
+      "avg_trade_usd": 3043.0119626508153,
+      "both_sides_pct": 80.99173553719008,
+      "round_trip_wallets": 17,
+      "round_trip_share_pct": 14.049586776859504,
+      "avg_round_trip_ratio": 0.40029924569325254,
+      "median_round_trip_ratio": 0.2192660960286142,
+      "wash_volume_usd": 305.61418899252214,
+      "wash_volume_share_pct": 0.0338153124592203,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x38cf404b7707c6123b2c5b6ddc8ba90cd51ac713",
+          "buy_usd": 99.9440302391156,
+          "sell_usd": 99.9440302391156,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xdf4d801cfdff2d5f9104bdb61e5e4569682278f5",
+          "buy_usd": 92.45257430076599,
+          "sell_usd": 92.452574300766,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9999999999999999
+        },
+        {
+          "address": "0xb08ad031d57e3bbd88052f658a7050899a374d30",
+          "buy_usd": 25.01422662813878,
+          "sell_usd": 25.01422662813878,
+          "trade_count": 3,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x44af7603f2584da227a6d8bbaa1cadded63af0e7",
+          "buy_usd": 20.39227473638654,
+          "sell_usd": 20.39227473638654,
+          "trade_count": 13,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xd7391b8d736a00bdf101ad7c1a709dfd778e25b1",
+          "buy_usd": 17.837227036178113,
+          "sell_usd": 17.837227036178113,
+          "trade_count": 6,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xb1ef0b38f5d34418272aed4ebb395fe95a933c72",
+          "buy_usd": 15.55860216293335,
+          "sell_usd": 15.55860216293335,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xff2718a18f2655d8755c2d6776c47028b0dabf6b",
+          "buy_usd": 10.014951229095459,
+          "sell_usd": 10.014951229095459,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x57388d5318ab10016494098b0a9554804eb85ca3",
+          "buy_usd": 9.904020845890045,
+          "sell_usd": 9.904020845890045,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x42477970683d4d0a52ec7082fee5d760cc5591c4",
+          "buy_usd": 3.4280575782060625,
+          "sell_usd": 3.4280575782060625,
+          "trade_count": 6,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x00c8ef6895e2fb38b538cac8c08edd6b82289ccd",
+          "buy_usd": 2.0012866981018784,
+          "sell_usd": 2.0012866981018784,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xf9d483422b24fd67b23f49a1fa2ea93ea1fa9b9e3bd8a251e1693bb2ce4f453e",
+      "market_id": "2080207",
+      "title": "Madrid Open: Aryna Sabalenka vs Naomi Osaka",
+      "volume_usd": 1786295.0209359683,
+      "trades": 12747,
+      "unique_wallets": 1488,
+      "distinct_buyers": 1328,
+      "distinct_sellers": 1487,
+      "trades_per_wallet": 8.566532258064516,
+      "avg_trade_usd": 140.13454310315905,
+      "both_sides_pct": 89.18010752688173,
+      "round_trip_wallets": 197,
+      "round_trip_share_pct": 13.239247311827956,
+      "avg_round_trip_ratio": 0.5874554861791864,
+      "median_round_trip_ratio": 0.6393438820998583,
+      "wash_volume_usd": 136413.97927697244,
+      "wash_volume_share_pct": 15.27339859073171,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xde9f7f4e77a1595623ceb58e469f776257ccd43c",
+          "buy_usd": 43307.63390482591,
+          "sell_usd": 40813.57508689314,
+          "trade_count": 483,
+          "round_trip_ratio": 0.9424106423497117
+        },
+        {
+          "address": "0x6c04488c637b6fc769788bb9fdee8f7f94b4fe01",
+          "buy_usd": 19708.013764599145,
+          "sell_usd": 21528.77717037999,
+          "trade_count": 45,
+          "round_trip_ratio": 0.9154265292742259
+        },
+        {
+          "address": "0x42c99f38d2b951b0dc8e8bd5371fa80c9dd19623",
+          "buy_usd": 10517.699062456659,
+          "sell_usd": 10608.118029035319,
+          "trade_count": 139,
+          "round_trip_ratio": 0.9914764365996706
+        },
+        {
+          "address": "0x6ce36046e1f97eed1ff9b0f239bceef64e8f07b5",
+          "buy_usd": 5870.808666305578,
+          "sell_usd": 5565.895832114009,
+          "trade_count": 54,
+          "round_trip_ratio": 0.9480628902213147
+        },
+        {
+          "address": "0x528ff0b0cc2c8228721b30828ea574aba54e2101",
+          "buy_usd": 4189.443873756069,
+          "sell_usd": 4590.324190105277,
+          "trade_count": 32,
+          "round_trip_ratio": 0.9126684086467508
+        },
+        {
+          "address": "0x480e1e120dba94077cb8571fa72f6bc58c7971e9",
+          "buy_usd": 4446.946744848739,
+          "sell_usd": 4087.225479018774,
+          "trade_count": 59,
+          "round_trip_ratio": 0.9191082586615952
+        },
+        {
+          "address": "0x373d640755878aae784e2dd0a418548afd76303f",
+          "buy_usd": 3999.8959310015643,
+          "sell_usd": 4302.198121412935,
+          "trade_count": 13,
+          "round_trip_ratio": 0.929733084837086
+        },
+        {
+          "address": "0x014040fe22a26b3165c7925f5a61332144319510",
+          "buy_usd": 3594.416606313521,
+          "sell_usd": 3945.803071781822,
+          "trade_count": 9,
+          "round_trip_ratio": 0.910946780902164
+        },
+        {
+          "address": "0xfeab36deb82b3d240e5235d1efd28c1e82509cd0",
+          "buy_usd": 3056.3452451103244,
+          "sell_usd": 3313.635883162934,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9223539800012606
+        },
+        {
+          "address": "0x5b6331e7ff0831a3fe2ed12004747db1a9c911a4",
+          "buy_usd": 3010.0104461806422,
+          "sell_usd": 3023.9700839273173,
+          "trade_count": 58,
+          "round_trip_ratio": 0.9953836720075797
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xf7501f363b0b7a03d22eea623bd34afc456d1184891218f725c41ba57bdcc530",
+      "market_id": "2079677",
+      "title": "Dota 2: Aurora vs Team Falcons - Game 1 Winner",
+      "volume_usd": 1745601.586117291,
+      "trades": 3659,
+      "unique_wallets": 647,
+      "distinct_buyers": 536,
+      "distinct_sellers": 646,
+      "trades_per_wallet": 5.655332302936631,
+      "avg_trade_usd": 477.0706712537007,
+      "both_sides_pct": 82.68933539412674,
+      "round_trip_wallets": 237,
+      "round_trip_share_pct": 36.6306027820711,
+      "avg_round_trip_ratio": 0.7092540123509655,
+      "median_round_trip_ratio": 0.8518519065863948,
+      "wash_volume_usd": 181323.42036119458,
+      "wash_volume_share_pct": 20.774891796988896,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xee00ba338c59557141789b127927a55f5cc5cea1",
+          "buy_usd": 20002.02326886415,
+          "sell_usd": 20002.02326886415,
+          "trade_count": 3,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
+          "buy_usd": 18467.79462842379,
+          "sell_usd": 20496.93630725832,
+          "trade_count": 47,
+          "round_trip_ratio": 0.9010026840881594
+        },
+        {
+          "address": "0xc44f432b014f36679e13615f95996eac32bbd49f",
+          "buy_usd": 16993.497790508896,
+          "sell_usd": 16993.497790508896,
+          "trade_count": 6,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xb4e7cfbcf9174cfc99d8a0d45565b56d3b0c6a52",
+          "buy_usd": 13310.925603815527,
+          "sell_usd": 13859.673248010917,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9604068844643113
+        },
+        {
+          "address": "0xf7c2664cb29240811d6a89dd3960ebbc03a79b8d",
+          "buy_usd": 10036.35283971348,
+          "sell_usd": 10036.35283971348,
+          "trade_count": 7,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xbb3559b5c40ba446ab9d043e6925e020a60db62a",
+          "buy_usd": 9404.622762383968,
+          "sell_usd": 9153.92282504037,
+          "trade_count": 4,
+          "round_trip_ratio": 0.9733429034127417
+        },
+        {
+          "address": "0xd06c49e1c86f970bc5c48f91169a607e9b03cdaf",
+          "buy_usd": 5806.789472983996,
+          "sell_usd": 5613.899214031,
+          "trade_count": 16,
+          "round_trip_ratio": 0.9667819438175923
+        },
+        {
+          "address": "0xcdfb7564a5731d30713c91943ae395d5f815980c",
+          "buy_usd": 4841.551367165619,
+          "sell_usd": 4719.938353433043,
+          "trade_count": 6,
+          "round_trip_ratio": 0.9748813955466155
+        },
+        {
+          "address": "0x21468ad63a833f5f9ea5c2835fb4e9dec57ad41b",
+          "buy_usd": 4691.12636920539,
+          "sell_usd": 4998.734054950166,
+          "trade_count": 7,
+          "round_trip_ratio": 0.9384628823291455
+        },
+        {
+          "address": "0x1c0180ddfa25ce792b1efb724215cd7cd012e7d0",
+          "buy_usd": 4286.760514055497,
+          "sell_usd": 4056.522372332436,
+          "trade_count": 11,
+          "round_trip_ratio": 0.9462908783991659
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x0e0884e524251bd287d70b5e7bef5b602301eb98572cc9c6221e7979110f031b",
+      "market_id": "2077208",
+      "title": "Dota 2: Team Liquid vs Team Falcons (BO3) - PGL Wallachia Playoffs",
+      "volume_usd": 1727255.0846207787,
+      "trades": 11073,
+      "unique_wallets": 1192,
+      "distinct_buyers": 1024,
+      "distinct_sellers": 1191,
+      "trades_per_wallet": 9.289429530201343,
+      "avg_trade_usd": 155.98799644367188,
+      "both_sides_pct": 85.8221476510067,
+      "round_trip_wallets": 337,
+      "round_trip_share_pct": 28.27181208053691,
+      "avg_round_trip_ratio": 0.7049918459731219,
+      "median_round_trip_ratio": 0.7857143571428714,
+      "wash_volume_usd": 265489.686900805,
+      "wash_volume_share_pct": 30.741225110834584,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
+          "buy_usd": 42654.9654342604,
+          "sell_usd": 46844.6786544545,
+          "trade_count": 35,
+          "round_trip_ratio": 0.9105615975914971
+        },
+        {
+          "address": "0xc0f5345be7d24194892f10627123ffe91c633d04",
+          "buy_usd": 33088.73079464201,
+          "sell_usd": 36322.198295599315,
+          "trade_count": 289,
+          "round_trip_ratio": 0.9109781992091305
+        },
+        {
+          "address": "0x1c8ff58712619753bca2a413bb69fd9cf3824d12",
+          "buy_usd": 25502.57402032519,
+          "sell_usd": 25304.80457201507,
+          "trade_count": 79,
+          "round_trip_ratio": 0.9922451181534655
+        },
+        {
+          "address": "0xdf2ae1db3dd587ef7bbd798b72056d9ab89a5ae1",
+          "buy_usd": 22596.57545601362,
+          "sell_usd": 23163.348313121263,
+          "trade_count": 13,
+          "round_trip_ratio": 0.9755314797564657
+        },
+        {
+          "address": "0xef27152015c5313daf457804e7319e869ed3381b",
+          "buy_usd": 19884.6250974342,
+          "sell_usd": 18412.936376317255,
+          "trade_count": 71,
+          "round_trip_ratio": 0.925988611105027
+        },
+        {
+          "address": "0x540d7ca774ceee03806de41df88fad996351c8f9",
+          "buy_usd": 12432.593289563676,
+          "sell_usd": 11891.29711455062,
+          "trade_count": 116,
+          "round_trip_ratio": 0.9564615231588539
+        },
+        {
+          "address": "0x36016583aab3fb983fe87535d3f290ce9b2844fb",
+          "buy_usd": 11414.934738285086,
+          "sell_usd": 10860.76007973493,
+          "trade_count": 39,
+          "round_trip_ratio": 0.9514517891467671
+        },
+        {
+          "address": "0x08c263965a9cbec5e83ac1d6f14b9bbc957bc023",
+          "buy_usd": 9378.637774033816,
+          "sell_usd": 10319.671124432401,
+          "trade_count": 109,
+          "round_trip_ratio": 0.9088116918599628
+        },
+        {
+          "address": "0xea7957606f259bcba522a4681494555547a7a9cc",
+          "buy_usd": 7587.897871855403,
+          "sell_usd": 7828.122347715998,
+          "trade_count": 10,
+          "round_trip_ratio": 0.969312631408899
+        },
+        {
+          "address": "0xeb692293f3373f9dc3e3c93cbab711540e05cfd1",
+          "buy_usd": 7539.923132523253,
+          "sell_usd": 8147.2501878677995,
+          "trade_count": 75,
+          "round_trip_ratio": 0.9254561918021216
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xe09fa5ff787378a06c1552f25e92506270d481a9b5bf401a85a8741bed71d59b",
+      "market_id": "2071464",
+      "title": "Dota 2: Aurora vs BetBoom Team (BO3) - PGL Wallachia Playoffs",
+      "volume_usd": 1725834.0476696482,
+      "trades": 5804,
+      "unique_wallets": 1008,
+      "distinct_buyers": 801,
+      "distinct_sellers": 1007,
+      "trades_per_wallet": 5.757936507936508,
+      "avg_trade_usd": 297.35252371978777,
+      "both_sides_pct": 79.36507936507937,
+      "round_trip_wallets": 321,
+      "round_trip_share_pct": 31.845238095238095,
+      "avg_round_trip_ratio": 0.6987038742627663,
+      "median_round_trip_ratio": 0.784054840906925,
+      "wash_volume_usd": 260776.7807570765,
+      "wash_volume_share_pct": 30.22037734267638,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
+          "buy_usd": 51968.890244637536,
+          "sell_usd": 51978.88456635098,
+          "trade_count": 17,
+          "round_trip_ratio": 0.9998077234285263
+        },
+        {
+          "address": "0xef62ee9c449b67cbeaed565e8fade3aef2cfcf76",
+          "buy_usd": 26446.863061326512,
+          "sell_usd": 25656.458723364143,
+          "trade_count": 45,
+          "round_trip_ratio": 0.9701134937580486
+        },
+        {
+          "address": "0xef27152015c5313daf457804e7319e869ed3381b",
+          "buy_usd": 20659.469351711272,
+          "sell_usd": 20659.469351711272,
+          "trade_count": 20,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x7d116c0d108b3ce548ab7a022f08441f147899ca",
+          "buy_usd": 18160.277081155447,
+          "sell_usd": 18160.27708115545,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9999999999999998
+        },
+        {
+          "address": "0xbff708b6020423dcd9d7fb873aed4c3e500392fb",
+          "buy_usd": 14935.884625340841,
+          "sell_usd": 14946.011033067069,
+          "trade_count": 59,
+          "round_trip_ratio": 0.9993224675330545
+        },
+        {
+          "address": "0xdf2ae1db3dd587ef7bbd798b72056d9ab89a5ae1",
+          "buy_usd": 11045.966474802013,
+          "sell_usd": 11045.966474802015,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9999999999999999
+        },
+        {
+          "address": "0xd06c49e1c86f970bc5c48f91169a607e9b03cdaf",
+          "buy_usd": 10411.405318970756,
+          "sell_usd": 9759.254381947674,
+          "trade_count": 111,
+          "round_trip_ratio": 0.9373618721927204
+        },
+        {
+          "address": "0xcc6e0ef500f1acea5df228a5b4f4dc97218cfa6f",
+          "buy_usd": 7671.685030210555,
+          "sell_usd": 7671.685030210555,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x36016583aab3fb983fe87535d3f290ce9b2844fb",
+          "buy_usd": 7505.885336224848,
+          "sell_usd": 8215.861566936965,
+          "trade_count": 19,
+          "round_trip_ratio": 0.913584689210287
+        },
+        {
+          "address": "0x39d3c773be30fcc73161fc6768f46d563a779ef0",
+          "buy_usd": 7360.858001383692,
+          "sell_usd": 7360.858001383692,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x29a5804068ca51ab7b515ffda7478ef1890eabcaaa40f2d2b311291adfca2c1a",
+      "market_id": "1823779",
+      "title": "Will Bitcoin dip to $65,000 in April?",
+      "volume_usd": 1699353.596097014,
+      "trades": 11592,
+      "unique_wallets": 1530,
+      "distinct_buyers": 1331,
+      "distinct_sellers": 1528,
+      "trades_per_wallet": 7.576470588235294,
+      "avg_trade_usd": 146.59710111257883,
+      "both_sides_pct": 86.86274509803921,
+      "round_trip_wallets": 459,
+      "round_trip_share_pct": 30.0,
+      "avg_round_trip_ratio": 0.4920817697587399,
+      "median_round_trip_ratio": 0.4633881666072702,
+      "wash_volume_usd": 30550.995018955815,
+      "wash_volume_share_pct": 3.5956018911100944,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x375a753a45f326d91450b6c4d5a8db1b1b1294ba",
+          "buy_usd": 1999.8455510156164,
+          "sell_usd": 1999.8455510156164,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xd60efca7f0c8a4ee751de2dbb3609e820f69644d",
+          "buy_usd": 1875.5739181317329,
+          "sell_usd": 1875.5739181317329,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xae0f21790d847393dcc4da8b4d15f72ff84cf647",
+          "buy_usd": 1476.1054956869925,
+          "sell_usd": 1476.1054956869923,
+          "trade_count": 14,
+          "round_trip_ratio": 0.9999999999999999
+        },
+        {
+          "address": "0x21c52a310ce110d58270e2d5a9676c217a5e3533",
+          "buy_usd": 1233.9070022055148,
+          "sell_usd": 1233.9070022055148,
+          "trade_count": 6,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x612f4982d77f0bbb9152c2658ba1341957490160",
+          "buy_usd": 767.4777315780101,
+          "sell_usd": 767.4777315780101,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x2ef8b032680d7dfb2a39fbeda06dafc32787bb65",
+          "buy_usd": 758.3707860029403,
+          "sell_usd": 758.3707860029403,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xaac2469db4c243a2931acc252967b171bd97e8ce",
+          "buy_usd": 734.8581490526794,
+          "sell_usd": 739.6367259262204,
+          "trade_count": 63,
+          "round_trip_ratio": 0.993539292052383
+        },
+        {
+          "address": "0x4d5e665e8d6fcf505bb7a9e4812f346f08996408",
+          "buy_usd": 721.6513959235044,
+          "sell_usd": 721.6513959235044,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xaa6852608464fbb604249116df7601f30adf53a2",
+          "buy_usd": 699.5011992109902,
+          "sell_usd": 699.5011992109902,
+          "trade_count": 3,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xf597c5d6fc0076d78e467696324bbc19c3842370",
+          "buy_usd": 591.4257456064224,
+          "sell_usd": 591.4257456064224,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xd793e03a42e5d0212986221534ed789295e03eac43242714d60e4160acb0986f",
+      "market_id": "2085187",
+      "title": "Dota 2: BetBoom Team vs Aurora - Game 1 Winner",
+      "volume_usd": 1654585.353813156,
+      "trades": 5250,
+      "unique_wallets": 730,
+      "distinct_buyers": 581,
+      "distinct_sellers": 729,
+      "trades_per_wallet": 7.191780821917808,
+      "avg_trade_usd": 315.1591150120297,
+      "both_sides_pct": 79.45205479452055,
+      "round_trip_wallets": 155,
+      "round_trip_share_pct": 21.232876712328768,
+      "avg_round_trip_ratio": 0.7105846195672036,
+      "median_round_trip_ratio": 0.7887920742615706,
+      "wash_volume_usd": 116465.1914458932,
+      "wash_volume_share_pct": 14.077870467968015,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xef62ee9c449b67cbeaed565e8fade3aef2cfcf76",
+          "buy_usd": 27281.923748711095,
+          "sell_usd": 25777.41562465453,
+          "trade_count": 134,
+          "round_trip_ratio": 0.9448532978130751
+        },
+        {
+          "address": "0x8d8580952e72014cd508ede860c73d0ca16fc436",
+          "buy_usd": 16586.84450897877,
+          "sell_usd": 15553.339390413646,
+          "trade_count": 227,
+          "round_trip_ratio": 0.9376912758779604
+        },
+        {
+          "address": "0xbb3559b5c40ba446ab9d043e6925e020a60db62a",
+          "buy_usd": 9167.625784923663,
+          "sell_usd": 9053.938592600538,
+          "trade_count": 49,
+          "round_trip_ratio": 0.987599058361426
+        },
+        {
+          "address": "0x249f840c2a1cabe9fdc4c86a0106c851a695fed3",
+          "buy_usd": 7849.404059997916,
+          "sell_usd": 8397.254954712713,
+          "trade_count": 15,
+          "round_trip_ratio": 0.9347583349952556
+        },
+        {
+          "address": "0x87da2f16cf98af9b3e2f6ba6d9c4c470815b53d1",
+          "buy_usd": 6339.942588859084,
+          "sell_usd": 6732.599869695539,
+          "trade_count": 23,
+          "round_trip_ratio": 0.9416782092451587
+        },
+        {
+          "address": "0xad72ffe37df00548959c2f86f0333e7c958e4f5e",
+          "buy_usd": 4646.534500541891,
+          "sell_usd": 5033.612424606905,
+          "trade_count": 6,
+          "round_trip_ratio": 0.9231013651005834
+        },
+        {
+          "address": "0xd3b034d7bfb2473fb252d0414646d9786bac329e",
+          "buy_usd": 4050.1610721230504,
+          "sell_usd": 4086.9830595374106,
+          "trade_count": 10,
+          "round_trip_ratio": 0.9909904232833967
+        },
+        {
+          "address": "0xd06c49e1c86f970bc5c48f91169a607e9b03cdaf",
+          "buy_usd": 2902.8850266600757,
+          "sell_usd": 2990.3262868127467,
+          "trade_count": 108,
+          "round_trip_ratio": 0.9707586223823519
+        },
+        {
+          "address": "0x0c67f9ff563d0bc9f57ae5517132bab774b9d062",
+          "buy_usd": 2761.8254733304725,
+          "sell_usd": 2761.8254733304725,
+          "trade_count": 5,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x18168cc0ace9249764810cf9467d4a839b272ee6",
+          "buy_usd": 2470.308700898986,
+          "sell_usd": 2548.6589043790495,
+          "trade_count": 9,
+          "round_trip_ratio": 0.969258262317706
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x2b4a6fa7fd83548aba3bc41b08124ab478b53f75a9f5ce4d6b409d857f885402",
+      "market_id": "1965106",
+      "title": "Will Lille OSC win on 2026-04-26?",
+      "volume_usd": 1647878.1030968504,
+      "trades": 3065,
+      "unique_wallets": 661,
+      "distinct_buyers": 539,
+      "distinct_sellers": 660,
+      "trades_per_wallet": 4.636913767019667,
+      "avg_trade_usd": 537.6437530495434,
+      "both_sides_pct": 81.39183055975793,
+      "round_trip_wallets": 152,
+      "round_trip_share_pct": 22.995461422087747,
+      "avg_round_trip_ratio": 0.7076326217143367,
+      "median_round_trip_ratio": 0.7857142857142857,
+      "wash_volume_usd": 12476.939074620608,
+      "wash_volume_share_pct": 1.514303643112042,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x762ee19681f0482dfe3e44ca42e9a26b34564bf0",
+          "buy_usd": 3645.635931241392,
+          "sell_usd": 3354.5988694108714,
+          "trade_count": 23,
+          "round_trip_ratio": 0.9201683691625735
+        },
+        {
+          "address": "0x9b1e0334569aa1768a07705a859686aad58e82c9",
+          "buy_usd": 1031.26986322205,
+          "sell_usd": 1000.8581866746179,
+          "trade_count": 5,
+          "round_trip_ratio": 0.970510457415661
+        },
+        {
+          "address": "0xb8c4482802bbc9256926cde54b3daa03ee8e7385",
+          "buy_usd": 901.9991397857666,
+          "sell_usd": 901.9991397857666,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xc8266f21fd7a6e31b9d3ce3621d1406e6bfafcb3",
+          "buy_usd": 630.6762874480248,
+          "sell_usd": 682.0261544013977,
+          "trade_count": 8,
+          "round_trip_ratio": 0.9247098272962249
+        },
+        {
+          "address": "0xe9076a87c5ed90ef16e6fe6529c943baeca0cff6",
+          "buy_usd": 596.6911982013373,
+          "sell_usd": 655.6615570484305,
+          "trade_count": 8,
+          "round_trip_ratio": 0.9100597584025545
+        },
+        {
+          "address": "0xe500b551852709b193ca65ca4fb0a4c70cee4b37",
+          "buy_usd": 522.0878856322784,
+          "sell_usd": 570.0284677544985,
+          "trade_count": 8,
+          "round_trip_ratio": 0.9158979159215127
+        },
+        {
+          "address": "0xf6415fa0aa9cb944c1c4afb9bc53ca82dd797b6f",
+          "buy_usd": 500.08486407718664,
+          "sell_usd": 502.78634790384774,
+          "trade_count": 17,
+          "round_trip_ratio": 0.9946269745828943
+        },
+        {
+          "address": "0x21ec35c90e7678fbd54bf059e445ce08f7d17307",
+          "buy_usd": 444.37188414337277,
+          "sell_usd": 474.0026540204011,
+          "trade_count": 9,
+          "round_trip_ratio": 0.9374881772797985
+        },
+        {
+          "address": "0xb598499f29ec116bc54a126e90377e2334a77d52",
+          "buy_usd": 387.1940489164789,
+          "sell_usd": 412.9997482763922,
+          "trade_count": 11,
+          "round_trip_ratio": 0.9375164283571347
+        },
+        {
+          "address": "0x94c4d3e30b8aa59303602d206e25a0342d9d5415",
+          "buy_usd": 348.5394753072605,
+          "sell_usd": 375.29766511061155,
+          "trade_count": 13,
+          "round_trip_ratio": 0.9287014221219185
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xafd4821dd14994396b6a7e3e33353c5d3f2f2a9dbdf463195aa515010698af7f",
+      "market_id": "2015225",
+      "title": "Indian Premier League: Rajasthan Royals vs Sunrisers Hyderabad",
+      "volume_usd": 1635929.850494182,
+      "trades": 13821,
+      "unique_wallets": 1497,
+      "distinct_buyers": 1368,
+      "distinct_sellers": 1496,
+      "trades_per_wallet": 9.23246492985972,
+      "avg_trade_usd": 118.36551989683684,
+      "both_sides_pct": 91.31596526386106,
+      "round_trip_wallets": 277,
+      "round_trip_share_pct": 18.50367401469606,
+      "avg_round_trip_ratio": 0.6016843347822491,
+      "median_round_trip_ratio": 0.6349827420121856,
+      "wash_volume_usd": 73039.65423252794,
+      "wash_volume_share_pct": 8.929435967008502,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x6e021a82c12e01886444ab3e918114faaf11d70a",
+          "buy_usd": 13476.891177908954,
+          "sell_usd": 14516.862380190645,
+          "trade_count": 156,
+          "round_trip_ratio": 0.9283611585585594
+        },
+        {
+          "address": "0x3d1487b9a384635dcd7e438eb183e95351b5ee01",
+          "buy_usd": 11780.173039743777,
+          "sell_usd": 11738.34219585855,
+          "trade_count": 31,
+          "round_trip_ratio": 0.9964490467377602
+        },
+        {
+          "address": "0xc294ebb34421f7ba2f6965d8fecd345f61c5570e",
+          "buy_usd": 11445.449815598902,
+          "sell_usd": 10974.644834652441,
+          "trade_count": 26,
+          "round_trip_ratio": 0.9588653142924269
+        },
+        {
+          "address": "0x46986132369d9c20140e2fbdedd008cc4bf3d7a5",
+          "buy_usd": 4504.228369345751,
+          "sell_usd": 4345.476538556776,
+          "trade_count": 49,
+          "round_trip_ratio": 0.9647549329715638
+        },
+        {
+          "address": "0x689c37af05b28153d718757a5b3c1008c4226b1e",
+          "buy_usd": 2700.868222839611,
+          "sell_usd": 2501.5382935152948,
+          "trade_count": 32,
+          "round_trip_ratio": 0.9261978323715673
+        },
+        {
+          "address": "0x7b842c1f82f598a654865d7a223cf2b52209a13e",
+          "buy_usd": 2310.7157002909607,
+          "sell_usd": 2421.2747873910275,
+          "trade_count": 22,
+          "round_trip_ratio": 0.9543384800123424
+        },
+        {
+          "address": "0x0d20142b11c168232d00dce7f8473cdb2da09c8c",
+          "buy_usd": 2397.269999271769,
+          "sell_usd": 2164.5799501083047,
+          "trade_count": 25,
+          "round_trip_ratio": 0.9029354018386958
+        },
+        {
+          "address": "0x09a5f4192788c7e117c1d19fc80e85b0ab480306",
+          "buy_usd": 1930.7309299397468,
+          "sell_usd": 2099.324375382256,
+          "trade_count": 23,
+          "round_trip_ratio": 0.9196915696213879
+        },
+        {
+          "address": "0x8d99438e28fa592aadb3d08ab1bfafa18a419675",
+          "buy_usd": 1655.1486988847898,
+          "sell_usd": 1759.48490165447,
+          "trade_count": 13,
+          "round_trip_ratio": 0.9407007115141647
+        },
+        {
+          "address": "0xf4a51b9383ee0007fa309451a1079fbeffa44dd9",
+          "buy_usd": 1434.7009879992843,
+          "sell_usd": 1434.7009879992843,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x1f31607cd84c2a47578ee1d816dcf3f646da962b7ae2338a3f71bd6dfc3806cb",
+      "market_id": "2014350",
+      "title": "LoL: T1 vs BNK FEARX (BO3) - LCK Rounds 1-2",
+      "volume_usd": 1601391.272104551,
+      "trades": 6860,
+      "unique_wallets": 1215,
+      "distinct_buyers": 1031,
+      "distinct_sellers": 1214,
+      "trades_per_wallet": 5.6460905349794235,
+      "avg_trade_usd": 233.4389609481853,
+      "both_sides_pct": 84.77366255144034,
+      "round_trip_wallets": 204,
+      "round_trip_share_pct": 16.790123456790123,
+      "avg_round_trip_ratio": 0.5605460270005618,
+      "median_round_trip_ratio": 0.5000257579077547,
+      "wash_volume_usd": 66679.44614104657,
+      "wash_volume_share_pct": 8.327689466349637,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x96310cc9363ac6f77b2d391723d5ffdf71b92bcf",
+          "buy_usd": 8372.260881910272,
+          "sell_usd": 8442.43775517264,
+          "trade_count": 217,
+          "round_trip_ratio": 0.9916876054881932
+        },
+        {
+          "address": "0x8b9bf08a6fbe3542f5bc338b5a2a6e76c8933de2",
+          "buy_usd": 7373.601207236647,
+          "sell_usd": 7453.974990574359,
+          "trade_count": 16,
+          "round_trip_ratio": 0.9892173258644755
+        },
+        {
+          "address": "0xef21a27f427697d4c9f86630bd212ed1c54b3dc9",
+          "buy_usd": 5144.210966320037,
+          "sell_usd": 5144.210966320037,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xd57bdee2e83f08623bbf13a4ac98b8944677c48f",
+          "buy_usd": 4546.258200554014,
+          "sell_usd": 4546.258200554014,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x9055a9e36aa73274e3a92dc2dbb081bb4d9e756a",
+          "buy_usd": 3118.704260336423,
+          "sell_usd": 3309.9010593911644,
+          "trade_count": 15,
+          "round_trip_ratio": 0.9422348899184585
+        },
+        {
+          "address": "0xbb6a6c23b6df4234dc541fca178718625f4f1a00",
+          "buy_usd": 2799.7286309733636,
+          "sell_usd": 2799.7286309733636,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x973fecf1447ca1a2a4c870873fd3f3111e6ddc4e",
+          "buy_usd": 2373.3330696171824,
+          "sell_usd": 2373.3330696171824,
+          "trade_count": 6,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xc8408a6d7eecaf6757491d541bb613fa877716d6",
+          "buy_usd": 2437.3482160382746,
+          "sell_usd": 2294.7218658296815,
+          "trade_count": 51,
+          "round_trip_ratio": 0.941482981680631
+        },
+        {
+          "address": "0x3045b3d70d1790e8e187bd26d4b09d03db958f78",
+          "buy_usd": 2245.624142880823,
+          "sell_usd": 2245.624142880823,
+          "trade_count": 4,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x3090e4b3c6d2982eedbd181469243bc2c8a6be73",
+          "buy_usd": 2111.364543613261,
+          "sell_usd": 2111.364543613261,
+          "trade_count": 3,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0x24b6bade3cce1deaee8a6381420b7fb88b0f409b447747471b0245061d986280",
+      "market_id": "2037907",
+      "title": "Clavicular pregnancy in 2026?",
+      "volume_usd": 1562608.1541267675,
+      "trades": 19130,
+      "unique_wallets": 1676,
+      "distinct_buyers": 1449,
+      "distinct_sellers": 1673,
+      "trades_per_wallet": 11.414081145584726,
+      "avg_trade_usd": 81.6836463213156,
+      "both_sides_pct": 86.39618138424821,
+      "round_trip_wallets": 170,
+      "round_trip_share_pct": 10.143198090692124,
+      "avg_round_trip_ratio": 0.491218775881501,
+      "median_round_trip_ratio": 0.4855842222923269,
+      "wash_volume_usd": 27957.12869980633,
+      "wash_volume_share_pct": 3.578264790948773,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xf0d5eb1cbe7350f1f896ade6c172e6700414c665",
+          "buy_usd": 6458.576995968529,
+          "sell_usd": 6403.610115939121,
+          "trade_count": 249,
+          "round_trip_ratio": 0.9914893203156486
+        },
+        {
+          "address": "0x7f6072089320fe2c500882d96191da532b2cdb9e",
+          "buy_usd": 4082.464488929568,
+          "sell_usd": 4084.690517201583,
+          "trade_count": 7,
+          "round_trip_ratio": 0.999455031351178
+        },
+        {
+          "address": "0x3d1487b9a384635dcd7e438eb183e95351b5ee01",
+          "buy_usd": 3605.722428750367,
+          "sell_usd": 3954.0484177426288,
+          "trade_count": 33,
+          "round_trip_ratio": 0.9119064937522637
+        },
+        {
+          "address": "0x0562e01b3c3e65bb93bf0de32f02cec238a79d66",
+          "buy_usd": 3468.150539472103,
+          "sell_usd": 3814.108050724943,
+          "trade_count": 39,
+          "round_trip_ratio": 0.9092953039998213
+        },
+        {
+          "address": "0xe74b89a7c41f37460a977a542488429bbe09ee88",
+          "buy_usd": 903.3147892490447,
+          "sell_usd": 901.3740505389035,
+          "trade_count": 19,
+          "round_trip_ratio": 0.9978515366589374
+        },
+        {
+          "address": "0x7d490dbf97e703d01da643b1674c595261244f7c",
+          "buy_usd": 817.5586117161392,
+          "sell_usd": 857.1868042615771,
+          "trade_count": 9,
+          "round_trip_ratio": 0.9537694790115493
+        },
+        {
+          "address": "0x8594c920aebb0fdbd76ec860a558017a69037eed",
+          "buy_usd": 886.1669258308902,
+          "sell_usd": 809.8100969922557,
+          "trade_count": 16,
+          "round_trip_ratio": 0.9138347114827823
+        },
+        {
+          "address": "0x9c2617462567859fcf5764e03b9a687ebca274bc",
+          "buy_usd": 830.1315627155543,
+          "sell_usd": 764.7574842091262,
+          "trade_count": 19,
+          "round_trip_ratio": 0.9212485328318631
+        },
+        {
+          "address": "0x65e035a56ecf7738fad42f0b10bf694225e93189",
+          "buy_usd": 637.5888087972222,
+          "sell_usd": 630.8227582958756,
+          "trade_count": 8,
+          "round_trip_ratio": 0.9893880657753225
+        },
+        {
+          "address": "0x797f96327e128ff4fbb1dee703b36f16f75aaa36",
+          "buy_usd": 604.0266213800242,
+          "sell_usd": 638.6650299466739,
+          "trade_count": 20,
+          "round_trip_ratio": 0.945764356990797
+        }
+      ],
+      "signals_tripped": [
+        "both_sides>70%"
+      ],
+      "flagged": false
+    },
+    {
+      "question_id": "0xa96fd141524936c81267bc9d22a336f0574763309dee8467e103dc70364d5102",
+      "market_id": "1963598",
+      "title": "Will FC Internazionale Milano win on 2026-04-26?",
+      "volume_usd": 4787007.433850948,
+      "trades": 8860,
+      "unique_wallets": 2398,
+      "distinct_buyers": 1210,
+      "distinct_sellers": 2397,
+      "trades_per_wallet": 3.694745621351126,
+      "avg_trade_usd": 540.2942927597006,
+      "both_sides_pct": 50.41701417848207,
+      "round_trip_wallets": 129,
+      "round_trip_share_pct": 5.379482902418682,
+      "avg_round_trip_ratio": 0.5227979753494651,
+      "median_round_trip_ratio": 0.44927538985507803,
+      "wash_volume_usd": 40787.86126953732,
+      "wash_volume_share_pct": 1.7041068698205548,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0xf2ce7b12a3d385ccbdacb5d16bb1596820c65462",
+          "buy_usd": 17306.54358624065,
+          "sell_usd": 17306.54358624065,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x85e82665370ff64b5438fe51f713156052d3474a",
+          "buy_usd": 5005.768634157658,
+          "sell_usd": 5108.509554818451,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9798882786538228
+        },
+        {
+          "address": "0x8310308a509afb014a76922c21334b629ea3c875",
+          "buy_usd": 3362.1288034611784,
+          "sell_usd": 3369.6125595039916,
+          "trade_count": 13,
+          "round_trip_ratio": 0.9977790455399078
+        },
+        {
+          "address": "0x86ce23f9d5d29c50e1435ec4b7d3d5db3849307d",
+          "buy_usd": 1946.6246541473893,
+          "sell_usd": 2037.1553200539722,
+          "trade_count": 19,
+          "round_trip_ratio": 0.9555602535479796
+        },
+        {
+          "address": "0xfe787d2da716d60e8acff57fb87eb13cd4d10319",
+          "buy_usd": 1819.0969565731014,
+          "sell_usd": 1879.3477936251604,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9679405604133344
+        },
+        {
+          "address": "0x0178034c3b9df6d926e3e713046b08567ab73f7a",
+          "buy_usd": 1798.1786464691163,
+          "sell_usd": 1997.7540789842606,
+          "trade_count": 3,
+          "round_trip_ratio": 0.9001001001001001
+        },
+        {
+          "address": "0x30a99dd330549f1106905b625c2f993b0decdc10",
+          "buy_usd": 1198.4808430772748,
+          "sell_usd": 1198.4808430772748,
+          "trade_count": 5,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xf21b648dab9956dc8d64c79d287b8625c31d0167",
+          "buy_usd": 1054.0251821279526,
+          "sell_usd": 1054.0251821279526,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0xdbdd45150249e229eb4ca8aa48a30dca21faa5de",
+          "buy_usd": 1039.1562829164648,
+          "sell_usd": 1039.1562829164648,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        },
+        {
+          "address": "0x51eb0959202f6547037ffbc565c6096200036bfa",
+          "buy_usd": 999.5971908110107,
+          "sell_usd": 999.5971908110107,
+          "trade_count": 2,
+          "round_trip_ratio": 1.0
+        }
+      ],
+      "signals_tripped": [],
+      "flagged": false
+    },
+    {
+      "question_id": "0x3af17478741b6e1a7e47f30c745412de20060c0ae74fbd79622356c055f8d800",
+      "market_id": "1965060",
+      "title": "Will VfB Stuttgart win on 2026-04-26?",
+      "volume_usd": 2820337.8942438494,
+      "trades": 9265,
+      "unique_wallets": 2402,
+      "distinct_buyers": 1308,
+      "distinct_sellers": 2401,
+      "trades_per_wallet": 3.857202331390508,
+      "avg_trade_usd": 304.40775976728,
+      "both_sides_pct": 54.41298917568693,
+      "round_trip_wallets": 224,
+      "round_trip_share_pct": 9.325562031640299,
+      "avg_round_trip_ratio": 0.672573650028783,
+      "median_round_trip_ratio": 0.6129033064516531,
+      "wash_volume_usd": 140865.3017661833,
+      "wash_volume_share_pct": 9.989250015303586,
+      "sampled": false,
+      "top_suspects": [
+        {
+          "address": "0x23c8a4c266d10ba5846837eac391fea89ed6f293",
+          "buy_usd": 55485.67181912455,
+          "sell_usd": 59837.5822780838,
+          "trade_count": 633,
+          "round_trip_ratio": 0.9272712851476089
+        },
+        {
+          "address": "0xc96e5287ab294ac0388c2ddb00180fc464cff1f9",
+          "buy_usd": 33950.30680843773,
+          "sell_usd": 32564.328064679008,
+          "trade_count": 44,
+          "round_trip_ratio": 0.959176252763222
+        },
+        {
+          "address": "0x1d9c17ab5d8e0c6d0d827432ddcec975f21b4695",
+          "buy_usd": 19186.469872123205,
+          "sell_usd": 18080.14662542641,
+          "trade_count": 44,
+          "round_trip_ratio": 0.942338363749539
+        },
+        {
+          "address": "0xbe87c7186b2d00e6ff0fe5ab46934546072c6fc0",
+          "buy_usd": 13049.783398978543,
+          "sell_usd": 13676.774658660059,
+          "trade_count": 88,
+          "round_trip_ratio": 0.9541564970302038
+        },
+        {
+          "address": "0x16b251e0f8b8315a871e7a14596a01da3b53aa5a",
+          "buy_usd": 2188.6764466022014,
+          "sell_usd": 2208.6844741557597,
+          "trade_count": 8,
+          "round_trip_ratio": 0.9909412015216859
+        },
+        {
+          "address": "0x762ee19681f0482dfe3e44ca42e9a26b34564bf0",
+          "buy_usd": 2118.7000340419295,
+          "sell_usd": 2014.2842996206282,
+          "trade_count": 15,
+          "round_trip_ratio": 0.9507170752142279
+        },
+        {
+          "address": "0x31c1a77f809dd278c7c66a4941cad97072b87047",
+          "buy_usd": 1883.5292990255605,
+          "sell_usd": 1999.429701759074,
+          "trade_count": 15,
+          "round_trip_ratio": 0.9420332694710167
+        },
+        {
+          "address": "0xb10d991e5998c8429f8a295c7bcd09175b884ba0",
+          "buy_usd": 1668.211376464319,
+          "sell_usd": 1648.729191553867,
+          "trade_count": 16,
+          "round_trip_ratio": 0.9883215129777237
+        },
+        {
+          "address": "0x38f1cfeceedc974a52e8e9d554f5e0beb4fe9ff1",
+          "buy_usd": 1385.6745540988923,
+          "sell_usd": 1345.1837146532534,
+          "trade_count": 11,
+          "round_trip_ratio": 0.970778968751454
+        },
+        {
+          "address": "0xd7f9d0ef6cabe0f2419827effca57463f5aa29a9",
+          "buy_usd": 1212.9184636178875,
+          "sell_usd": 1136.0725965085062,
+          "trade_count": 147,
+          "round_trip_ratio": 0.9366438310451918
+        }
+      ],
+      "signals_tripped": [],
+      "flagged": false
+    }
+  ]
+}

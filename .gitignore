@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# system
+.DS_Store
+*.log
+
+# scan output (everything except the demo file referenced by ARTICLE.md)
+output/*
+!output/.gitkeep
+!output/top50_96h.json
