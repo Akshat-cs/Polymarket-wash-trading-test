@@ -1,6 +1,6 @@
 # How Much of Polymarket's Volume Is Wash Trading? We Measured It.
 
-*Polymarket • Wash Trading • Prediction Markets • On-chain Analysis • April 29, 2026*
+_Polymarket • Wash Trading • Prediction Markets • On-chain Analysis • April 29, 2026_
 
 We pulled four days of Polymarket trades from Bitquery's prediction-market API on Polygon (April 25 to April 29, 2026), scanned the top 50 markets by USDC volume, and applied four wash-trade signals to each one. **8 of the 50 markets tripped at least 2 of the 4 signals. Across all 50 markets, $27.28M (12.8% of $212.74M of reported volume) is round-trip dollars cycled through the same wallets. Inside the 8 flagged markets, that share rises to 53% of their reported volume.**
 
@@ -50,7 +50,7 @@ Numbers below are read as: **Wash share** is the share of reported volume that c
 
 **Will the Fed decrease interest rates by 50+ bps after the April 2026 meeting?** — $2.06M volume, 1,010 trades, 388 wallets. Both-sides 97%. MedRT 1.00. Wash share <1%.
 
-The two markets at the bottom (Trump, Fed) trip on MedRT = 1.00 rather than on the dollar wash share — many wallets there have *exactly equal* buy and sell amounts measured to the cent (for example $300.13 / $300.13, $200.06 / $200.06), but the dollar size is small relative to total market volume.
+The two markets at the bottom (Trump, Fed) trip on MedRT = 1.00 rather than on the dollar wash share — many wallets there have _exactly equal_ buy and sell amounts measured to the cent (for example $300.13 / $300.13, $200.06 / $200.06), but the dollar size is small relative to total market volume.
 
 ## What round-trip ratio ≥ 0.9 looks like in practice
 
@@ -75,7 +75,7 @@ These are statistical signals, not motive determinations. A wallet that round-tr
 
 ## Resources
 
-**Code, queries, and raw output:** `<github-repo-url>` *(replace with your repo link)*
+**Code, queries, and raw output:** `https://github.com/Akshat-cs/Polymarket-wash-trading-test`
 
 Reproduce with:
 
